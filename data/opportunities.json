@@ -23,7 +23,7 @@
     "arctic_relevance_reasoning": "Excluded: Non-defense opportunity (social services, education, wildlife, etc.)",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:51.751562",
-    "last_updated": "2026-11-29T03:22:29.613002",
+    "last_updated": "2026-11-29T19:04:09.396196",
     "raw_data": {
       "id": "361896",
       "number": "20-597",
@@ -66,7 +66,7 @@
       "arctic"
     ],
     "first_seen": "2026-04-20T20:32:51.751650",
-    "last_updated": "2026-11-29T03:22:29.613081",
+    "last_updated": "2026-11-29T19:04:09.396277",
     "raw_data": {
       "id": "349724",
       "number": "23-572",
@@ -107,7 +107,7 @@
     "arctic_relevance_reasoning": "Excluded: Non-defense opportunity (social services, education, wildlife, etc.)",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:51.751690",
-    "last_updated": "2026-11-29T03:22:31.335453",
+    "last_updated": "2026-11-29T19:04:11.067118",
     "raw_data": {
       "id": "351547",
       "number": "EPA-OLEM-R10-NC-24-01",
@@ -150,7 +150,7 @@
       "naval"
     ],
     "first_seen": "2026-04-20T20:32:51.751718",
-    "last_updated": "2026-11-29T03:22:29.613182",
+    "last_updated": "2026-11-29T19:04:09.396378",
     "raw_data": {
       "id": "360183",
       "number": "N00178-26-0001",
@@ -437,7 +437,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:51.751907",
-    "last_updated": "2026-11-29T03:22:29.613397",
+    "last_updated": "2026-11-29T19:04:09.396588",
     "raw_data": {
       "id": "344592",
       "number": "W911NF-23-S-0001",
@@ -478,7 +478,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:51.751932",
-    "last_updated": "2026-11-29T03:22:29.613349",
+    "last_updated": "2026-11-29T19:04:09.396543",
     "raw_data": {
       "id": "349586",
       "number": "HT9425-23-S-SOC1",
@@ -519,7 +519,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:52.146111",
-    "last_updated": "2026-11-29T03:22:29.843124",
+    "last_updated": "2026-11-29T19:04:09.614168",
     "raw_data": {
       "id": "361080",
       "number": "W912HZ26S0001",
@@ -560,7 +560,7 @@
     "arctic_relevance_reasoning": "Excluded: Non-defense opportunity (social services, education, wildlife, etc.)",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:52.146157",
-    "last_updated": "2026-11-29T03:22:29.843253",
+    "last_updated": "2026-11-29T19:04:09.614291",
     "raw_data": {
       "id": "345083",
       "number": "P23AS00132",
@@ -642,7 +642,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:52.146215",
-    "last_updated": "2026-11-29T03:22:29.843318",
+    "last_updated": "2026-11-29T19:04:09.614338",
     "raw_data": {
       "id": "356561",
       "number": "GR-RDC-25-002",
@@ -683,7 +683,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:52.146242",
-    "last_updated": "2026-11-29T03:22:29.843367",
+    "last_updated": "2026-11-29T19:04:09.614383",
     "raw_data": {
       "id": "356559",
       "number": "GR-RCE-25-001",
@@ -724,7 +724,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:52.146270",
-    "last_updated": "2026-11-29T03:22:29.843414",
+    "last_updated": "2026-11-29T19:04:09.614429",
     "raw_data": {
       "id": "356562",
       "number": "GR-RDC-25-001",
@@ -765,7 +765,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:52.146288",
-    "last_updated": "2026-11-29T03:22:29.843443",
+    "last_updated": "2026-11-29T19:04:09.614475",
     "raw_data": {
       "id": "332127",
       "number": "EDA-SEA-TA-SRO-2021-2006853",
@@ -807,7 +807,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:52.146304",
-    "last_updated": "2026-11-29T03:22:29.843471",
+    "last_updated": "2026-11-29T19:04:09.614504",
     "raw_data": {
       "id": "332052",
       "number": "EDA-ATL-TA-ATRO-2021-2006846",
@@ -849,7 +849,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:52.146322",
-    "last_updated": "2026-11-29T03:22:29.843498",
+    "last_updated": "2026-11-29T19:04:09.614532",
     "raw_data": {
       "id": "332126",
       "number": "EDA-DEN-TA-DRO-2021-2006850",
@@ -891,7 +891,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:52.146338",
-    "last_updated": "2026-11-29T03:22:29.843525",
+    "last_updated": "2026-11-29T19:04:09.614562",
     "raw_data": {
       "id": "332137",
       "number": "EDA-AUS-TA-AURO-2021-2006848",
@@ -933,7 +933,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:52.146354",
-    "last_updated": "2026-11-29T03:22:29.843552",
+    "last_updated": "2026-11-29T19:04:09.614593",
     "raw_data": {
       "id": "332125",
       "number": "EDA-CHI-TA-CRO-2021-2006849",
@@ -975,7 +975,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:52.146370",
-    "last_updated": "2026-11-29T03:22:29.843578",
+    "last_updated": "2026-11-29T19:04:09.614621",
     "raw_data": {
       "id": "332138",
       "number": "EDA-PHI-TA-PRO-2021-2006851",
@@ -1263,7 +1263,7 @@
     "arctic_relevance_reasoning": "Excluded: Non-defense opportunity (social services, education, wildlife, etc.)",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:52.146521",
-    "last_updated": "2026-11-29T03:22:29.843635",
+    "last_updated": "2026-11-29T19:04:09.614680",
     "raw_data": {
       "id": "359225",
       "number": "EDA-DISASTER-2025",
@@ -1345,7 +1345,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:52.146573",
-    "last_updated": "2026-11-29T03:22:29.843787",
+    "last_updated": "2026-11-29T19:04:09.614836",
     "raw_data": {
       "id": "359701",
       "number": "PAR-26-106",
@@ -1431,7 +1431,7 @@
       "antarctic"
     ],
     "first_seen": "2026-04-20T20:32:52.146644",
-    "last_updated": "2026-11-29T03:22:29.843744",
+    "last_updated": "2026-11-29T19:04:09.614792",
     "raw_data": {
       "id": "357893",
       "number": "25-525",
@@ -1513,7 +1513,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:52.146677",
-    "last_updated": "2026-11-29T03:22:29.843662",
+    "last_updated": "2026-11-29T19:04:09.614707",
     "raw_data": {
       "id": "334259",
       "number": "MAPUTO-PCO-FY22-01",
@@ -1598,7 +1598,7 @@
       "antarctic"
     ],
     "first_seen": "2026-04-20T20:32:52.531396",
-    "last_updated": "2026-11-29T03:22:29.843704",
+    "last_updated": "2026-11-29T19:04:09.614750",
     "raw_data": {
       "id": "357826",
       "number": "25-526",
@@ -1730,7 +1730,7 @@
     "arctic_relevance_reasoning": "Excluded: Non-defense opportunity (social services, education, wildlife, etc.)",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:52.531463",
-    "last_updated": "2026-11-29T03:22:29.843839",
+    "last_updated": "2026-11-29T19:04:09.614888",
     "raw_data": {
       "id": "347414",
       "number": "EDA-DISASTER-2023",
@@ -1771,7 +1771,7 @@
     "arctic_relevance_reasoning": "Excluded: Non-defense opportunity (social services, education, wildlife, etc.)",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:52.531480",
-    "last_updated": "2026-11-29T03:22:29.843865",
+    "last_updated": "2026-11-29T19:04:09.614914",
     "raw_data": {
       "id": "346815",
       "number": "PWEAA2023",
@@ -1813,7 +1813,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:52.531496",
-    "last_updated": "2026-11-29T03:22:29.843891",
+    "last_updated": "2026-11-29T19:04:09.614939",
     "raw_data": {
       "id": "103313",
       "number": "NOAA-OAR-CPO-2012-2003041",
@@ -1856,7 +1856,7 @@
       "joint base elmendorf"
     ],
     "first_seen": "2026-04-20T20:32:52.531513",
-    "last_updated": "2026-11-29T03:22:29.843917",
+    "last_updated": "2026-11-29T19:04:09.614964",
     "raw_data": {
       "id": "348746",
       "number": "W9126G-23-2-SOI-3250",
@@ -2348,7 +2348,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:52.531814",
-    "last_updated": "2026-11-29T03:22:30.322754",
+    "last_updated": "2026-11-29T19:04:10.063697",
     "raw_data": {
       "id": "353012",
       "number": "DOS-AZE-PD-24-02",
@@ -2389,7 +2389,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:52.531831",
-    "last_updated": "2026-11-29T03:22:30.322810",
+    "last_updated": "2026-11-29T19:04:10.063751",
     "raw_data": {
       "id": "338874",
       "number": "TIRCVEFY22",
@@ -2430,7 +2430,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:52.531847",
-    "last_updated": "2026-11-29T03:22:30.322850",
+    "last_updated": "2026-11-29T19:04:10.063789",
     "raw_data": {
       "id": "334093",
       "number": "AFHAR-FY21-02",
@@ -2471,7 +2471,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:52.531862",
-    "last_updated": "2026-11-29T03:22:30.322934",
+    "last_updated": "2026-11-29T19:04:10.063871",
     "raw_data": {
       "id": "348303",
       "number": "TIRYOUTHFY23",
@@ -2512,7 +2512,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:53.007903",
-    "last_updated": "2026-11-29T03:22:30.322965",
+    "last_updated": "2026-11-29T19:04:10.063902",
     "raw_data": {
       "id": "340365",
       "number": "TIRDEMCOMMR2FY22",
@@ -2594,7 +2594,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:53.007969",
-    "last_updated": "2026-11-29T03:22:30.322996",
+    "last_updated": "2026-11-29T19:04:10.063933",
     "raw_data": {
       "id": "347569",
       "number": "TIRDEMCOMMR2FY23",
@@ -3004,7 +3004,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:53.008288",
-    "last_updated": "2026-11-29T03:22:30.841434",
+    "last_updated": "2026-11-29T19:04:10.574247",
     "raw_data": {
       "id": "358882",
       "number": "PD-19-126Y",
@@ -3045,7 +3045,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:53.008303",
-    "last_updated": "2026-11-29T03:22:30.323115",
+    "last_updated": "2026-11-29T19:04:10.064050",
     "raw_data": {
       "id": "356425",
       "number": "PD-24-7298",
@@ -3086,7 +3086,7 @@
     "arctic_relevance_reasoning": "Excluded: Non-defense opportunity (social services, education, wildlife, etc.)",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:53.008320",
-    "last_updated": "2026-11-29T03:22:30.323144",
+    "last_updated": "2026-11-29T19:04:10.064079",
     "raw_data": {
       "id": "325472",
       "number": "L20AS00080",
@@ -3127,7 +3127,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:53.008336",
-    "last_updated": "2026-11-29T03:22:30.323171",
+    "last_updated": "2026-11-29T19:04:10.064108",
     "raw_data": {
       "id": "335224",
       "number": "SCB60021PAS0002",
@@ -3168,7 +3168,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:53.008357",
-    "last_updated": "2026-11-29T03:22:30.323197",
+    "last_updated": "2026-11-29T19:04:10.064137",
     "raw_data": {
       "id": "322814",
       "number": "AFCP20",
@@ -3209,7 +3209,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:53.008376",
-    "last_updated": "2026-11-29T03:22:30.323223",
+    "last_updated": "2026-11-29T19:04:10.064165",
     "raw_data": {
       "id": "335069",
       "number": "S-NL800-20-GR-3013",
@@ -3250,7 +3250,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:53.008391",
-    "last_updated": "2026-11-29T03:22:30.323249",
+    "last_updated": "2026-11-29T19:04:10.064191",
     "raw_data": {
       "id": "336962",
       "number": "FA8651-22-S0021",
@@ -3291,7 +3291,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:53.008407",
-    "last_updated": "2026-11-29T03:22:30.323274",
+    "last_updated": "2026-11-29T19:04:10.064218",
     "raw_data": {
       "id": "322815",
       "number": "AFCPLG20",
@@ -3332,7 +3332,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:53.008423",
-    "last_updated": "2026-11-29T03:22:30.323312",
+    "last_updated": "2026-11-29T19:04:10.064244",
     "raw_data": {
       "id": "322667",
       "number": "PAS-SCB-600-20-PAS-0001",
@@ -3555,7 +3555,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:53.522813",
-    "last_updated": "2026-11-29T03:22:30.323341",
+    "last_updated": "2026-11-29T19:04:10.064270",
     "raw_data": {
       "id": "360373",
       "number": "RFA-DE-27-003",
@@ -3596,7 +3596,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:53.522864",
-    "last_updated": "2026-11-29T03:22:30.323383",
+    "last_updated": "2026-11-29T19:04:10.064312",
     "raw_data": {
       "id": "359068",
       "number": "RFA-DA-27-004",
@@ -3647,7 +3647,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:53.522887",
-    "last_updated": "2026-11-29T03:22:30.323409",
+    "last_updated": "2026-11-29T19:04:10.064340",
     "raw_data": {
       "id": "254073",
       "number": "PD-14-5720",
@@ -3688,7 +3688,7 @@
     "arctic_relevance_reasoning": "Excluded: Non-defense opportunity (social services, education, wildlife, etc.)",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:53.522912",
-    "last_updated": "2026-11-29T03:22:30.323476",
+    "last_updated": "2026-11-29T19:04:10.064409",
     "raw_data": {
       "id": "358689",
       "number": "23-566",
@@ -3729,7 +3729,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:53.522927",
-    "last_updated": "2026-11-29T03:22:30.841384",
+    "last_updated": "2026-11-29T19:04:10.574201",
     "raw_data": {
       "id": "348164",
       "number": "PD-23-1320",
@@ -3770,7 +3770,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:53.522942",
-    "last_updated": "2026-11-29T03:22:30.841286",
+    "last_updated": "2026-11-29T19:04:10.574153",
     "raw_data": {
       "id": "45810",
       "number": "PD-98-1331",
@@ -4139,7 +4139,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:53.523122",
-    "last_updated": "2026-11-29T03:22:30.841809",
+    "last_updated": "2026-11-29T19:04:10.574631",
     "raw_data": {
       "id": "352238",
       "number": "N0016424SNB35",
@@ -4221,7 +4221,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:53.523170",
-    "last_updated": "2026-11-29T03:22:30.841895",
+    "last_updated": "2026-11-29T19:04:10.574716",
     "raw_data": {
       "id": "361895",
       "number": "DFOP0017890",
@@ -4306,7 +4306,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:53.523210",
-    "last_updated": "2026-11-29T03:22:30.841851",
+    "last_updated": "2026-11-29T19:04:10.574672",
     "raw_data": {
       "id": "325932",
       "number": "W911NF-20-S-0008",
@@ -4347,7 +4347,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:53.523234",
-    "last_updated": "2026-11-29T03:22:30.841981",
+    "last_updated": "2026-11-29T19:04:10.574803",
     "raw_data": {
       "id": "343725",
       "number": "HT942523SBAA1",
@@ -4388,7 +4388,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:53.523258",
-    "last_updated": "2026-11-29T03:22:30.841938",
+    "last_updated": "2026-11-29T19:04:10.574758",
     "raw_data": {
       "id": "356612",
       "number": "HDTRA1-25-S-0001",
@@ -4513,7 +4513,7 @@
     "arctic_relevance_reasoning": "Excluded: Non-defense opportunity (social services, education, wildlife, etc.)",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:54.044920",
-    "last_updated": "2026-11-29T03:22:31.335504",
+    "last_updated": "2026-11-29T19:04:11.067167",
     "raw_data": {
       "id": "334079",
       "number": "EDA-HDQ-RNTA-2021",
@@ -4678,7 +4678,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:54.045029",
-    "last_updated": "2026-11-29T03:22:31.335871",
+    "last_updated": "2026-11-29T19:04:11.067560",
     "raw_data": {
       "id": "331415",
       "number": "SI-INDUSTRY-DAY",
@@ -4924,7 +4924,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:54.045177",
-    "last_updated": "2026-11-29T03:22:31.336031",
+    "last_updated": "2026-11-29T19:04:11.067716",
     "raw_data": {
       "id": "280970",
       "number": "DE-SOL-0008318",
@@ -5211,7 +5211,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:54.045341",
-    "last_updated": "2026-11-29T03:22:31.336237",
+    "last_updated": "2026-11-29T19:04:11.067925",
     "raw_data": {
       "id": "334971",
       "number": "RFA-OH-22-005",
@@ -5252,7 +5252,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:54.045358",
-    "last_updated": "2026-11-29T03:22:31.336321",
+    "last_updated": "2026-11-29T19:04:11.067992",
     "raw_data": {
       "id": "359063",
       "number": "2025-FREETOWN-PDS-01",
@@ -5580,7 +5580,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:54.564842",
-    "last_updated": "2026-11-29T03:22:31.336476",
+    "last_updated": "2026-11-29T19:04:11.068145",
     "raw_data": {
       "id": "361614",
       "number": "PDS-NER-AEIF-26-001",
@@ -6113,7 +6113,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:54.565180",
-    "last_updated": "2026-11-29T03:22:31.820630",
+    "last_updated": "2026-11-29T19:04:11.562119",
     "raw_data": {
       "id": "334972",
       "number": "RFA-OH-22-006",
@@ -6195,7 +6195,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:54.565230",
-    "last_updated": "2026-11-29T03:22:31.820805",
+    "last_updated": "2026-11-29T19:04:11.562286",
     "raw_data": {
       "id": "358289",
       "number": "DFOP0017042",
@@ -6236,7 +6236,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:54.565342",
-    "last_updated": "2026-11-29T03:22:31.336451",
+    "last_updated": "2026-11-29T19:04:11.068119",
     "raw_data": {
       "id": "343653",
       "number": "W81XWH-22-DHAPP",
@@ -6482,7 +6482,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:55.163731",
-    "last_updated": "2026-11-29T03:22:31.820887",
+    "last_updated": "2026-11-29T19:04:11.562369",
     "raw_data": {
       "id": "361876",
       "number": "USDA-AMS-TM-SCMP-G-26-0020",
@@ -6819,7 +6819,7 @@
     "arctic_relevance_reasoning": "Excluded: Non-defense opportunity (social services, education, wildlife, etc.)",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:55.163964",
-    "last_updated": "2026-11-29T03:22:31.820927",
+    "last_updated": "2026-11-29T19:04:11.562412",
     "raw_data": {
       "id": "360205",
       "number": "USDA-NIFA-AFRI-011134",
@@ -6903,7 +6903,7 @@
       "naval"
     ],
     "first_seen": "2026-04-20T20:32:55.164012",
-    "last_updated": "2026-11-29T03:22:31.821134",
+    "last_updated": "2026-11-29T19:04:11.562640",
     "raw_data": {
       "id": "352741",
       "number": "N00173-24-S-BA01",
@@ -8174,7 +8174,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:55.552913",
-    "last_updated": "2026-11-29T03:22:32.334291",
+    "last_updated": "2026-11-29T19:04:12.073516",
     "raw_data": {
       "id": "361608",
       "number": "2026-FREETOWN-AEIF-01",
@@ -8217,7 +8217,7 @@
       "naval"
     ],
     "first_seen": "2026-04-20T20:32:55.553004",
-    "last_updated": "2026-11-29T03:22:32.334661",
+    "last_updated": "2026-11-29T19:04:12.073839",
     "raw_data": {
       "id": "356605",
       "number": "N0001425SB001",
@@ -8299,7 +8299,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:55.553061",
-    "last_updated": "2026-11-29T03:22:32.334449",
+    "last_updated": "2026-11-29T19:04:12.073638",
     "raw_data": {
       "id": "355791",
       "number": "TIRAMERICANSPACESFY24",
@@ -8340,7 +8340,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:55.553081",
-    "last_updated": "2026-11-29T03:22:32.334483",
+    "last_updated": "2026-11-29T19:04:12.073670",
     "raw_data": {
       "id": "346737",
       "number": "TIRCVEFY23",
@@ -8381,7 +8381,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:55.553097",
-    "last_updated": "2026-11-29T03:22:32.334562",
+    "last_updated": "2026-11-29T19:04:12.073741",
     "raw_data": {
       "id": "359120",
       "number": "PAS-TUNIS-FY2025",
@@ -8422,7 +8422,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:55.553113",
-    "last_updated": "2026-11-29T03:22:32.334591",
+    "last_updated": "2026-11-29T19:04:12.073769",
     "raw_data": {
       "id": "334551",
       "number": "DRC-ARDF-FY20-01",
@@ -8463,7 +8463,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:55.553131",
-    "last_updated": "2026-11-29T03:22:32.334618",
+    "last_updated": "2026-11-29T19:04:12.073795",
     "raw_data": {
       "id": "337347",
       "number": "SMK800-22-PAS002",
@@ -8586,7 +8586,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:56.073672",
-    "last_updated": "2026-11-29T03:22:32.834113",
+    "last_updated": "2026-11-29T19:04:12.563089",
     "raw_data": {
       "id": "351404",
       "number": "HM047623BAA0001",
@@ -8668,7 +8668,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:56.597341",
-    "last_updated": "2026-11-29T03:22:34.339477",
+    "last_updated": "2026-11-29T19:04:14.070993",
     "raw_data": {
       "id": "359866",
       "number": "FOR-TR-27-002",
@@ -8793,7 +8793,7 @@
       "autonomous"
     ],
     "first_seen": "2026-04-20T20:32:56.597405",
-    "last_updated": "2026-11-29T03:22:34.339703",
+    "last_updated": "2026-11-29T19:04:14.071215",
     "raw_data": {
       "id": "339728",
       "number": "W911NF-22-S-0011",
@@ -8998,7 +8998,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:57.303704",
-    "last_updated": "2026-11-29T03:22:34.830988",
+    "last_updated": "2026-11-29T19:04:14.569411",
     "raw_data": {
       "id": "360258",
       "number": "FA238424S2233",
@@ -9039,7 +9039,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:57.303771",
-    "last_updated": "2026-11-29T03:22:33.325472",
+    "last_updated": "2026-11-29T19:04:13.062529",
     "raw_data": {
       "id": "361526",
       "number": "DE-FOA-0003612",
@@ -9326,7 +9326,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:57.304004",
-    "last_updated": "2026-11-29T03:22:32.833438",
+    "last_updated": "2026-11-29T19:04:12.562376",
     "raw_data": {
       "id": "348830",
       "number": "HQ003423NFOEASD07",
@@ -9408,7 +9408,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:57.304063",
-    "last_updated": "2026-11-29T03:22:39.863064",
+    "last_updated": "2026-11-29T19:04:19.584573",
     "raw_data": {
       "id": "350338",
       "number": "2023-NIST-CHIPS-SMME-01",
@@ -9449,7 +9449,7 @@
     "arctic_relevance_reasoning": "Excluded: Non-defense opportunity (social services, education, wildlife, etc.)",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:57.304093",
-    "last_updated": "2026-11-29T03:22:34.831257",
+    "last_updated": "2026-11-29T19:04:14.569710",
     "raw_data": {
       "id": "361169",
       "number": "USDA-NIFA-AFRI-011596",
@@ -9581,7 +9581,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:57.495344",
-    "last_updated": "2026-11-29T03:22:35.357537",
+    "last_updated": "2026-11-29T19:04:15.071979",
     "raw_data": {
       "id": "330175",
       "number": "FA7000-21-S-0001",
@@ -9745,7 +9745,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:58.585075",
-    "last_updated": "2026-11-29T03:22:36.357154",
+    "last_updated": "2026-11-29T19:04:16.092491",
     "raw_data": {
       "id": "350230",
       "number": "PD-24-1340",
@@ -9786,7 +9786,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:58.585140",
-    "last_updated": "2026-11-29T03:22:36.357259",
+    "last_updated": "2026-11-29T19:04:16.092603",
     "raw_data": {
       "id": "333638",
       "number": "S-DR860-21-NOFO-005",
@@ -9950,7 +9950,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:58.585327",
-    "last_updated": "2026-11-29T03:22:36.357435",
+    "last_updated": "2026-11-29T19:04:16.092758",
     "raw_data": {
       "id": "331311",
       "number": "95332421K0004",
@@ -10032,7 +10032,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:58.585442",
-    "last_updated": "2026-11-29T03:22:36.357483",
+    "last_updated": "2026-11-29T19:04:16.092806",
     "raw_data": {
       "id": "357485",
       "number": "PAR-25-265",
@@ -10073,7 +10073,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:58.585501",
-    "last_updated": "2026-11-29T03:22:36.357528",
+    "last_updated": "2026-11-29T19:04:16.092848",
     "raw_data": {
       "id": "357377",
       "number": "PAR-25-272",
@@ -10116,7 +10116,7 @@
     "arctic_relevance_reasoning": "Excluded: Non-defense opportunity (social services, education, wildlife, etc.)",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:58.585558",
-    "last_updated": "2026-11-29T03:22:36.357574",
+    "last_updated": "2026-11-29T19:04:16.092890",
     "raw_data": {
       "id": "357345",
       "number": "PAR-25-291",
@@ -10157,7 +10157,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:58.585612",
-    "last_updated": "2026-11-29T03:22:36.357618",
+    "last_updated": "2026-11-29T19:04:16.092935",
     "raw_data": {
       "id": "357487",
       "number": "PAR-25-266",
@@ -10239,7 +10239,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:58.585691",
-    "last_updated": "2026-11-29T03:22:36.357649",
+    "last_updated": "2026-11-29T19:04:16.092964",
     "raw_data": {
       "id": "351128",
       "number": "FOR-FD-24-006",
@@ -10280,7 +10280,7 @@
     "arctic_relevance_reasoning": "Excluded: Non-defense opportunity (social services, education, wildlife, etc.)",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:58.585750",
-    "last_updated": "2026-11-29T03:22:36.357693",
+    "last_updated": "2026-11-29T19:04:16.093008",
     "raw_data": {
       "id": "357346",
       "number": "PAR-25-290",
@@ -10526,7 +10526,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:59.061543",
-    "last_updated": "2026-11-29T03:22:36.357720",
+    "last_updated": "2026-11-29T19:04:16.093035",
     "raw_data": {
       "id": "361394",
       "number": "PAR-26-119",
@@ -10567,7 +10567,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:59.062530",
-    "last_updated": "2026-11-29T03:22:36.357815",
+    "last_updated": "2026-11-29T19:04:16.093132",
     "raw_data": {
       "id": "361008",
       "number": "26-501",
@@ -10608,7 +10608,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:59.062789",
-    "last_updated": "2026-11-29T03:22:36.357746",
+    "last_updated": "2026-11-29T19:04:16.093061",
     "raw_data": {
       "id": "360642",
       "number": "PAR-26-036",
@@ -10690,7 +10690,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:59.063508",
-    "last_updated": "2026-11-29T03:22:36.357856",
+    "last_updated": "2026-11-29T19:04:16.093173",
     "raw_data": {
       "id": "344124",
       "number": "23-510",
@@ -10813,7 +10813,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:59.064175",
-    "last_updated": "2026-11-29T03:22:36.357898",
+    "last_updated": "2026-11-29T19:04:16.093215",
     "raw_data": {
       "id": "351847",
       "number": "RFA-DA-25-060",
@@ -10854,7 +10854,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:59.064398",
-    "last_updated": "2026-11-29T03:22:36.357940",
+    "last_updated": "2026-11-29T19:04:16.093258",
     "raw_data": {
       "id": "355867",
       "number": "RFA-DA-25-024",
@@ -11182,7 +11182,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:59.065932",
-    "last_updated": "2026-11-29T03:22:32.834026",
+    "last_updated": "2026-11-29T19:04:12.563008",
     "raw_data": {
       "id": "332894",
       "number": "W911NF21S0009",
@@ -11223,7 +11223,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:59.066081",
-    "last_updated": "2026-11-29T03:22:36.836960",
+    "last_updated": "2026-11-29T19:04:16.579719",
     "raw_data": {
       "id": "356623",
       "number": "DE-FOA-0003467",
@@ -11264,7 +11264,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:59.066163",
-    "last_updated": "2026-11-29T03:22:36.836995",
+    "last_updated": "2026-11-29T19:04:16.579753",
     "raw_data": {
       "id": "326841",
       "number": "W911NF-17-S-0003-SPECIALNOTICE-LC-CSAC",
@@ -11305,7 +11305,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:59.636961",
-    "last_updated": "2026-11-29T03:22:36.837087",
+    "last_updated": "2026-11-29T19:04:16.579842",
     "raw_data": {
       "id": "359659",
       "number": "PAR-26-116",
@@ -11469,7 +11469,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:59.639808",
-    "last_updated": "2026-11-29T03:22:36.837250",
+    "last_updated": "2026-11-29T19:04:16.580001",
     "raw_data": {
       "id": "355936",
       "number": "AH-TPS-25-001",
@@ -11510,7 +11510,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:59.640081",
-    "last_updated": "2026-11-29T03:22:36.837277",
+    "last_updated": "2026-11-29T19:04:16.580029",
     "raw_data": {
       "id": "355937",
       "number": "PA-FPT-25-001",
@@ -11551,7 +11551,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:59.640142",
-    "last_updated": "2026-11-29T03:22:36.837323",
+    "last_updated": "2026-11-29T19:04:16.580055",
     "raw_data": {
       "id": "275109",
       "number": "PD-05-1743",
@@ -11808,7 +11808,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:59.640901",
-    "last_updated": "2026-11-29T03:22:36.837354",
+    "last_updated": "2026-11-29T19:04:16.580082",
     "raw_data": {
       "id": "352500",
       "number": "24-547",
@@ -11890,7 +11890,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:59.641265",
-    "last_updated": "2026-11-29T03:22:36.837382",
+    "last_updated": "2026-11-29T19:04:16.580108",
     "raw_data": {
       "id": "359070",
       "number": "NOT-HD-25-008",
@@ -11931,7 +11931,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:59.641348",
-    "last_updated": "2026-11-29T03:22:36.837409",
+    "last_updated": "2026-11-29T19:04:16.580134",
     "raw_data": {
       "id": "359827",
       "number": "NOT-HD-25-006",
@@ -11972,7 +11972,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:59.641446",
-    "last_updated": "2026-11-29T03:22:36.837451",
+    "last_updated": "2026-11-29T19:04:16.580175",
     "raw_data": {
       "id": "359816",
       "number": "PAR-25-003",
@@ -12013,7 +12013,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:32:59.641523",
-    "last_updated": "2026-11-29T03:22:36.837492",
+    "last_updated": "2026-11-29T19:04:16.580217",
     "raw_data": {
       "id": "360007",
       "number": "RFA-FD-25-017",
@@ -12185,7 +12185,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:33:00.068456",
-    "last_updated": "2026-11-29T03:22:37.334761",
+    "last_updated": "2026-11-29T19:04:17.074514",
     "raw_data": {
       "id": "359985",
       "number": "FOR-FD-25-017",
@@ -12685,7 +12685,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:33:00.070386",
-    "last_updated": "2026-11-29T03:22:37.334843",
+    "last_updated": "2026-11-29T19:04:17.074596",
     "raw_data": {
       "id": "357192",
       "number": "PAR-25-243",
@@ -12808,7 +12808,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:33:00.070908",
-    "last_updated": "2026-11-29T03:22:37.334884",
+    "last_updated": "2026-11-29T19:04:17.074636",
     "raw_data": {
       "id": "342752",
       "number": "FOR-FD-23-015",
@@ -12849,7 +12849,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:33:00.071089",
-    "last_updated": "2026-11-29T03:22:37.334918",
+    "last_updated": "2026-11-29T19:04:17.074668",
     "raw_data": {
       "id": "356044",
       "number": "FOR-FD-25-004",
@@ -12931,7 +12931,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:33:00.071268",
-    "last_updated": "2026-11-29T03:22:37.334954",
+    "last_updated": "2026-11-29T19:04:17.074699",
     "raw_data": {
       "id": "356045",
       "number": "FOR-FD-25-005",
@@ -13013,7 +13013,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:33:00.071598",
-    "last_updated": "2026-11-29T03:22:37.334988",
+    "last_updated": "2026-11-29T19:04:17.074728",
     "raw_data": {
       "id": "360911",
       "number": "PAR-26-081",
@@ -13054,7 +13054,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:33:00.071751",
-    "last_updated": "2026-11-29T03:22:37.842054",
+    "last_updated": "2026-11-29T19:04:17.580703",
     "raw_data": {
       "id": "357724",
       "number": "25-522",
@@ -13095,7 +13095,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:33:00.071925",
-    "last_updated": "2026-11-29T03:22:37.335038",
+    "last_updated": "2026-11-29T19:04:17.074773",
     "raw_data": {
       "id": "359655",
       "number": "RFA-AG-26-011",
@@ -13341,7 +13341,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:33:00.657332",
-    "last_updated": "2026-11-29T03:22:37.335082",
+    "last_updated": "2026-11-29T19:04:17.074816",
     "raw_data": {
       "id": "358937",
       "number": "PAR-25-446",
@@ -13382,7 +13382,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:33:00.657612",
-    "last_updated": "2026-11-29T03:22:37.335127",
+    "last_updated": "2026-11-29T19:04:17.074864",
     "raw_data": {
       "id": "356617",
       "number": "PA-25-080",
@@ -13450,7 +13450,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:33:00.657703",
-    "last_updated": "2026-11-29T03:22:37.335154",
+    "last_updated": "2026-11-29T19:04:17.074893",
     "raw_data": {
       "id": "325599",
       "number": "AFPRA-20-04",
@@ -13532,7 +13532,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:33:00.658072",
-    "last_updated": "2026-11-29T03:22:37.335198",
+    "last_updated": "2026-11-29T19:04:17.074939",
     "raw_data": {
       "id": "357193",
       "number": "PAR-25-244",
@@ -13573,7 +13573,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:33:00.658267",
-    "last_updated": "2026-11-29T03:22:37.335241",
+    "last_updated": "2026-11-29T19:04:17.074983",
     "raw_data": {
       "id": "356530",
       "number": "RFA-MH-26-120",
@@ -13705,7 +13705,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:33:00.658750",
-    "last_updated": "2026-11-29T03:22:37.335283",
+    "last_updated": "2026-11-29T19:04:17.075025",
     "raw_data": {
       "id": "357544",
       "number": "RFA-DA-26-055",
@@ -13747,7 +13747,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:33:00.658887",
-    "last_updated": "2026-11-29T03:22:37.335341",
+    "last_updated": "2026-11-29T19:04:17.075068",
     "raw_data": {
       "id": "357545",
       "number": "RFA-DA-26-056",
@@ -14003,7 +14003,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:33:00.659808",
-    "last_updated": "2026-11-29T03:22:37.335402",
+    "last_updated": "2026-11-29T19:04:17.075124",
     "raw_data": {
       "id": "355722",
       "number": "RFA-OH-25-003",
@@ -14135,7 +14135,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:33:00.660679",
-    "last_updated": "2026-11-29T03:22:37.335431",
+    "last_updated": "2026-11-29T19:04:17.075152",
     "raw_data": {
       "id": "360666",
       "number": "RFA-TR-25-016",
@@ -14176,7 +14176,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:33:00.660883",
-    "last_updated": "2026-11-29T03:22:37.335457",
+    "last_updated": "2026-11-29T19:04:17.075180",
     "raw_data": {
       "id": "361170",
       "number": "PAR-25-461",
@@ -14340,7 +14340,7 @@
     "arctic_relevance_reasoning": "Excluded: Non-defense opportunity (social services, education, wildlife, etc.)",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:33:01.060133",
-    "last_updated": "2026-11-29T03:22:37.842097",
+    "last_updated": "2026-11-29T19:04:17.580747",
     "raw_data": {
       "id": "314126",
       "number": "19-570",
@@ -14587,7 +14587,7 @@
     "arctic_relevance_reasoning": "Excluded: Non-defense opportunity (social services, education, wildlife, etc.)",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:33:01.061555",
-    "last_updated": "2026-11-29T03:22:37.842139",
+    "last_updated": "2026-11-29T19:04:17.580788",
     "raw_data": {
       "id": "334326",
       "number": "21-595",
@@ -14628,7 +14628,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:33:01.061654",
-    "last_updated": "2026-11-29T03:22:37.335556",
+    "last_updated": "2026-11-29T19:04:17.075275",
     "raw_data": {
       "id": "351947",
       "number": "24-529",
@@ -15414,7 +15414,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:33:02.127903",
-    "last_updated": "2026-11-29T03:22:38.843231",
+    "last_updated": "2026-11-29T19:04:18.603359",
     "raw_data": {
       "id": "280932",
       "number": "DE-SOL-0008246",
@@ -15455,7 +15455,7 @@
     "arctic_relevance_reasoning": "Excluded: Non-defense opportunity (social services, education, wildlife, etc.)",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:33:02.127974",
-    "last_updated": "2026-11-29T03:22:38.843457",
+    "last_updated": "2026-11-29T19:04:18.603571",
     "raw_data": {
       "id": "347858",
       "number": "W911NF-23-S-0010",
@@ -15537,7 +15537,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:33:02.128069",
-    "last_updated": "2026-11-29T03:22:38.843360",
+    "last_updated": "2026-11-29T19:04:18.603480",
     "raw_data": {
       "id": "355499",
       "number": "RDK-RAD-FOA-2024",
@@ -15578,7 +15578,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:33:02.128151",
-    "last_updated": "2026-11-29T03:22:38.843504",
+    "last_updated": "2026-11-29T19:04:18.603614",
     "raw_data": {
       "id": "345938",
       "number": "HQ003423NFOEASD01",
@@ -15702,7 +15702,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:33:02.128432",
-    "last_updated": "2026-11-29T03:22:38.843549",
+    "last_updated": "2026-11-29T19:04:18.603658",
     "raw_data": {
       "id": "328902",
       "number": "20-01",
@@ -15745,7 +15745,7 @@
       "naval"
     ],
     "first_seen": "2026-04-20T20:33:02.128478",
-    "last_updated": "2026-11-29T03:22:38.843624",
+    "last_updated": "2026-11-29T19:04:18.603744",
     "raw_data": {
       "id": "361099",
       "number": "N00244-26-S-NPS-F001",
@@ -16075,7 +16075,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:33:02.561803",
-    "last_updated": "2026-11-29T03:22:40.351847",
+    "last_updated": "2026-11-29T19:04:20.102719",
     "raw_data": {
       "id": "334905",
       "number": "RANDENDEPSTEMFY22RFI",
@@ -16157,7 +16157,7 @@
     "arctic_relevance_reasoning": "Excluded: Non-defense opportunity (social services, education, wildlife, etc.)",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:33:02.561895",
-    "last_updated": "2026-11-29T03:22:40.351894",
+    "last_updated": "2026-11-29T19:04:20.102764",
     "raw_data": {
       "id": "358373",
       "number": "PAR-25-378",
@@ -16864,7 +16864,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:33:03.087604",
-    "last_updated": "2026-11-29T03:22:39.345296",
+    "last_updated": "2026-11-29T19:04:19.080921",
     "raw_data": {
       "id": "358100",
       "number": "DE-FOA-0003339",
@@ -17028,7 +17028,7 @@
     "arctic_relevance_reasoning": "Excluded: Non-defense opportunity (social services, education, wildlife, etc.)",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:33:03.089380",
-    "last_updated": "2026-11-29T03:22:40.849977",
+    "last_updated": "2026-11-29T19:04:20.589955",
     "raw_data": {
       "id": "337086",
       "number": "CDC-RFA-TP22-2201",
@@ -17192,7 +17192,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:33:03.089853",
-    "last_updated": "2026-11-29T03:22:32.334845",
+    "last_updated": "2026-11-29T19:04:12.074020",
     "raw_data": {
       "id": "327658",
       "number": "SRB10020FO006",
@@ -17685,7 +17685,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:33:03.711392",
-    "last_updated": "2026-11-29T03:22:41.840123",
+    "last_updated": "2026-11-29T19:04:21.575515",
     "raw_data": {
       "id": "345738",
       "number": "RFA-OH-24-001",
@@ -19264,7 +19264,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:34:13.077652",
-    "last_updated": "2026-11-29T03:24:17.502396",
+    "last_updated": "2026-11-29T19:05:59.523371",
     "raw_data": {
       "baa_number": "DON26BZ01",
       "topic_number": "NV001",
@@ -19299,7 +19299,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:34:13.077796",
-    "last_updated": "2026-11-29T03:24:17.502535",
+    "last_updated": "2026-11-29T19:05:59.523509",
     "raw_data": {
       "baa_number": "DON26BZ01",
       "topic_number": "NV002",
@@ -19334,7 +19334,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:34:13.077831",
-    "last_updated": "2026-11-29T03:24:17.502580",
+    "last_updated": "2026-11-29T19:05:59.523563",
     "raw_data": {
       "baa_number": "DON26BZ01",
       "topic_number": "NV003",
@@ -19369,7 +19369,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:34:13.077857",
-    "last_updated": "2026-11-29T03:24:17.502617",
+    "last_updated": "2026-11-29T19:05:59.523624",
     "raw_data": {
       "baa_number": "DON26BZ01",
       "topic_number": "NV004",
@@ -19407,7 +19407,7 @@
       "sonar"
     ],
     "first_seen": "2026-04-20T20:34:13.077880",
-    "last_updated": "2026-11-29T03:24:17.502668",
+    "last_updated": "2026-11-29T19:05:59.523675",
     "raw_data": {
       "baa_number": "DON26BZ01",
       "topic_number": "NV005",
@@ -19442,7 +19442,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:34:13.077905",
-    "last_updated": "2026-11-29T03:24:17.502720",
+    "last_updated": "2026-11-29T19:05:59.523720",
     "raw_data": {
       "baa_number": "DON26BZ01",
       "topic_number": "NV006",
@@ -19477,7 +19477,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:34:13.077959",
-    "last_updated": "2026-11-29T03:24:17.502765",
+    "last_updated": "2026-11-29T19:05:59.523763",
     "raw_data": {
       "baa_number": "DON26BZ01",
       "topic_number": "NV007",
@@ -19514,7 +19514,7 @@
       "expeditionary"
     ],
     "first_seen": "2026-04-20T20:34:13.078021",
-    "last_updated": "2026-11-29T03:24:17.502815",
+    "last_updated": "2026-11-29T19:05:59.523804",
     "raw_data": {
       "baa_number": "DON26BZ01",
       "topic_number": "NV008",
@@ -19549,7 +19549,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:34:13.078055",
-    "last_updated": "2026-11-29T03:24:17.502860",
+    "last_updated": "2026-11-29T19:05:59.523846",
     "raw_data": {
       "baa_number": "DON26BZ01",
       "topic_number": "NV009",
@@ -19584,7 +19584,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:34:13.078083",
-    "last_updated": "2026-11-29T03:24:17.502903",
+    "last_updated": "2026-11-29T19:05:59.523887",
     "raw_data": {
       "baa_number": "DON26BZ01",
       "topic_number": "NV010",
@@ -19621,7 +19621,7 @@
       "battery"
     ],
     "first_seen": "2026-04-20T20:34:13.078109",
-    "last_updated": "2026-11-29T03:24:17.502945",
+    "last_updated": "2026-11-29T19:05:59.523928",
     "raw_data": {
       "baa_number": "DON26BZ01",
       "topic_number": "NV011",
@@ -19656,7 +19656,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:34:13.078133",
-    "last_updated": "2026-11-29T03:24:17.502988",
+    "last_updated": "2026-11-29T19:05:59.523969",
     "raw_data": {
       "baa_number": "DON26BZ01",
       "topic_number": "NV012",
@@ -19691,7 +19691,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:34:13.078156",
-    "last_updated": "2026-11-29T03:24:17.503029",
+    "last_updated": "2026-11-29T19:05:59.524009",
     "raw_data": {
       "baa_number": "DON26BZ01",
       "topic_number": "NV013",
@@ -19726,7 +19726,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:34:13.078176",
-    "last_updated": "2026-11-29T03:24:17.503071",
+    "last_updated": "2026-11-29T19:05:59.524049",
     "raw_data": {
       "baa_number": "DON26BZ01",
       "topic_number": "NV014",
@@ -19761,7 +19761,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:34:13.078197",
-    "last_updated": "2026-11-29T03:24:17.503114",
+    "last_updated": "2026-11-29T19:05:59.524089",
     "raw_data": {
       "baa_number": "DON26BZ01",
       "topic_number": "NV015",
@@ -19798,7 +19798,7 @@
       "energy storage"
     ],
     "first_seen": "2026-04-20T20:34:13.078219",
-    "last_updated": "2026-11-29T03:24:17.503156",
+    "last_updated": "2026-11-29T19:05:59.524129",
     "raw_data": {
       "baa_number": "DON26BZ01",
       "topic_number": "NV016",
@@ -19833,7 +19833,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:34:13.078239",
-    "last_updated": "2026-11-29T03:24:17.503196",
+    "last_updated": "2026-11-29T19:05:59.524167",
     "raw_data": {
       "baa_number": "DON26BZ01",
       "topic_number": "NV017",
@@ -19868,7 +19868,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:34:13.078258",
-    "last_updated": "2026-11-29T03:24:17.503240",
+    "last_updated": "2026-11-29T19:05:59.524206",
     "raw_data": {
       "baa_number": "DON26BZ01",
       "topic_number": "NV018",
@@ -19903,7 +19903,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:34:13.078277",
-    "last_updated": "2026-11-29T03:24:17.503283",
+    "last_updated": "2026-11-29T19:05:59.524246",
     "raw_data": {
       "baa_number": "DON26BZ01",
       "topic_number": "NV019",
@@ -19940,7 +19940,7 @@
       "sonar"
     ],
     "first_seen": "2026-04-20T20:34:13.078295",
-    "last_updated": "2026-11-29T03:24:17.503339",
+    "last_updated": "2026-11-29T19:05:59.524288",
     "raw_data": {
       "baa_number": "DON26BZ01",
       "topic_number": "NV020",
@@ -19977,7 +19977,7 @@
       "sensor"
     ],
     "first_seen": "2026-04-20T20:34:13.078315",
-    "last_updated": "2026-11-29T03:24:17.503383",
+    "last_updated": "2026-11-29T19:05:59.524329",
     "raw_data": {
       "baa_number": "DON26BZ01",
       "topic_number": "NV021",
@@ -20012,7 +20012,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:34:13.078334",
-    "last_updated": "2026-11-29T03:24:17.503425",
+    "last_updated": "2026-11-29T19:05:59.524369",
     "raw_data": {
       "baa_number": "DON26BZ01",
       "topic_number": "NV022",
@@ -20047,7 +20047,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:34:13.078354",
-    "last_updated": "2026-11-29T03:24:17.503469",
+    "last_updated": "2026-11-29T19:05:59.524410",
     "raw_data": {
       "baa_number": "DON26BZ01",
       "topic_number": "NV023",
@@ -20084,7 +20084,7 @@
       "sensor"
     ],
     "first_seen": "2026-04-20T20:34:13.078373",
-    "last_updated": "2026-11-29T03:24:17.503512",
+    "last_updated": "2026-11-29T19:05:59.524481",
     "raw_data": {
       "baa_number": "DON26BZ01",
       "topic_number": "NV024",
@@ -20121,7 +20121,7 @@
       "sonar"
     ],
     "first_seen": "2026-04-20T20:34:13.078392",
-    "last_updated": "2026-11-29T03:24:17.503553",
+    "last_updated": "2026-11-29T19:05:59.524527",
     "raw_data": {
       "baa_number": "DON26BZ01",
       "topic_number": "NV025",
@@ -20158,7 +20158,7 @@
       "unmanned"
     ],
     "first_seen": "2026-04-20T20:34:13.078410",
-    "last_updated": "2026-11-29T03:24:17.503595",
+    "last_updated": "2026-11-29T19:05:59.524569",
     "raw_data": {
       "baa_number": "DON26BZ01",
       "topic_number": "NV026",
@@ -20195,7 +20195,7 @@
       "polar navigation"
     ],
     "first_seen": "2026-04-20T20:34:13.078429",
-    "last_updated": "2026-11-29T03:24:17.503635",
+    "last_updated": "2026-11-29T19:05:59.524608",
     "raw_data": {
       "baa_number": "DON26BZ01",
       "topic_number": "NV027",
@@ -20230,7 +20230,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:34:13.078447",
-    "last_updated": "2026-11-29T03:24:17.503676",
+    "last_updated": "2026-11-29T19:05:59.524649",
     "raw_data": {
       "baa_number": "DON26BZ01",
       "topic_number": "NV028",
@@ -20265,7 +20265,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:34:13.078466",
-    "last_updated": "2026-11-29T03:24:17.503715",
+    "last_updated": "2026-11-29T19:05:59.524687",
     "raw_data": {
       "baa_number": "DON26BZ01",
       "topic_number": "NV029",
@@ -20300,7 +20300,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:34:13.078493",
-    "last_updated": "2026-11-29T03:24:17.503757",
+    "last_updated": "2026-11-29T19:05:59.524727",
     "raw_data": {
       "baa_number": "DON26BZ01",
       "topic_number": "NV030",
@@ -20337,7 +20337,7 @@
       "autonomous"
     ],
     "first_seen": "2026-04-20T20:34:13.078514",
-    "last_updated": "2026-11-29T03:24:17.503801",
+    "last_updated": "2026-11-29T19:05:59.524766",
     "raw_data": {
       "baa_number": "DON26BZ01",
       "topic_number": "NV031",
@@ -20372,7 +20372,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:34:13.078533",
-    "last_updated": "2026-11-29T03:24:17.503842",
+    "last_updated": "2026-11-29T19:05:59.524806",
     "raw_data": {
       "baa_number": "DON26BZ01",
       "topic_number": "NV032",
@@ -20409,7 +20409,7 @@
       "naval"
     ],
     "first_seen": "2026-04-20T20:34:13.078553",
-    "last_updated": "2026-11-29T03:24:17.503882",
+    "last_updated": "2026-11-29T19:05:59.524846",
     "raw_data": {
       "baa_number": "DON26BZ01",
       "topic_number": "NV033",
@@ -20444,7 +20444,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:34:13.078573",
-    "last_updated": "2026-11-29T03:24:17.503922",
+    "last_updated": "2026-11-29T19:05:59.524886",
     "raw_data": {
       "baa_number": "DON26BZ01",
       "topic_number": "NV034",
@@ -20479,7 +20479,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:34:13.078593",
-    "last_updated": "2026-11-29T03:24:17.503963",
+    "last_updated": "2026-11-29T19:05:59.524926",
     "raw_data": {
       "baa_number": "DON26BZ01",
       "topic_number": "NV035",
@@ -20516,7 +20516,7 @@
       "propulsion"
     ],
     "first_seen": "2026-04-20T20:34:13.078610",
-    "last_updated": "2026-11-29T03:24:17.504003",
+    "last_updated": "2026-11-29T19:05:59.524966",
     "raw_data": {
       "baa_number": "DON26BZ01",
       "topic_number": "NV036",
@@ -20553,7 +20553,7 @@
       "sensor"
     ],
     "first_seen": "2026-04-20T20:34:13.078631",
-    "last_updated": "2026-11-29T03:24:17.504042",
+    "last_updated": "2026-11-29T19:05:59.525004",
     "raw_data": {
       "baa_number": "DON26BZ01",
       "topic_number": "NV037",
@@ -20588,7 +20588,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-20T20:34:13.078650",
-    "last_updated": "2026-11-29T03:24:17.504081",
+    "last_updated": "2026-11-29T19:05:59.525043",
     "raw_data": {
       "baa_number": "DON26BZ01",
       "topic_number": "NV038",
@@ -23021,7 +23021,7 @@
       "resilient"
     ],
     "first_seen": "2026-04-20T20:34:13.078789",
-    "last_updated": "2026-11-29T03:24:17.506452",
+    "last_updated": "2026-11-29T19:05:59.525287",
     "raw_data": {
       "baa_number": "DON26BZ01",
       "topic_number": "NP001",
@@ -24322,7 +24322,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-21T00:47:52.627513",
-    "last_updated": "2026-11-29T03:22:39.345242",
+    "last_updated": "2026-11-29T19:04:19.080868",
     "raw_data": {
       "source": "darpa_opportunities_page",
       "card_lines": [
@@ -24468,7 +24468,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-21T00:47:52.627690",
-    "last_updated": "2026-11-29T03:23:27.500943",
+    "last_updated": "2026-11-29T19:05:08.987847",
     "raw_data": {
       "source": "darpa_opportunities_page",
       "card_lines": [
@@ -24516,7 +24516,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-21T00:47:52.627760",
-    "last_updated": "2026-11-29T03:23:27.501178",
+    "last_updated": "2026-11-29T19:05:08.988083",
     "raw_data": {
       "source": "darpa_opportunities_page",
       "card_lines": [
@@ -24564,7 +24564,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-21T00:47:52.627794",
-    "last_updated": "2026-11-29T03:23:27.501271",
+    "last_updated": "2026-11-29T19:05:08.988179",
     "raw_data": {
       "source": "darpa_opportunities_page",
       "card_lines": [
@@ -24660,7 +24660,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-21T00:47:52.627855",
-    "last_updated": "2026-11-29T03:23:27.501375",
+    "last_updated": "2026-11-29T19:05:08.988269",
     "raw_data": {
       "source": "darpa_opportunities_page",
       "card_lines": [
@@ -28345,7 +28345,7 @@
     "arctic_relevance_reasoning": "Excluded: Non-defense opportunity (social services, education, wildlife, etc.)",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-22T23:37:45.896946",
-    "last_updated": "2026-11-29T03:22:34.831114",
+    "last_updated": "2026-11-29T19:04:14.569568",
     "raw_data": {
       "id": "362029",
       "number": "USDA-NIFA-TCRGP-011697",
@@ -29854,7 +29854,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-23T23:35:42.545014",
-    "last_updated": "2026-11-29T03:22:31.820441",
+    "last_updated": "2026-11-29T19:04:11.561933",
     "raw_data": {
       "id": "362034",
       "number": "NOAA-NMFS-AK-2026-33268",
@@ -37998,7 +37998,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-29T12:20:20.046253",
-    "last_updated": "2026-11-29T03:22:30.323435",
+    "last_updated": "2026-11-29T19:04:10.064367",
     "raw_data": {
       "id": "362108",
       "number": "PAR-28-010",
@@ -40185,7 +40185,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-04-30T12:18:24.942834",
-    "last_updated": "2026-11-29T03:22:31.821174",
+    "last_updated": "2026-11-29T19:04:11.562681",
     "raw_data": {
       "id": "354620",
       "number": "DHS-24-MT-144-000-99",
@@ -46247,7 +46247,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-05-04T23:42:33.963670",
-    "last_updated": "2026-11-29T03:22:36.837132",
+    "last_updated": "2026-11-29T19:04:16.579885",
     "raw_data": {
       "id": "359695",
       "number": "PAR-27-075",
@@ -46290,7 +46290,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-05-04T23:42:36.466247",
-    "last_updated": "2026-11-29T03:22:38.843408",
+    "last_updated": "2026-11-29T19:04:18.603524",
     "raw_data": {
       "id": "360676",
       "number": "PAR-27-081",
@@ -46581,7 +46581,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-05-05T12:11:03.093781",
-    "last_updated": "2026-11-29T03:24:17.504126",
+    "last_updated": "2026-11-29T19:05:59.525083",
     "raw_data": {
       "baa_number": "DON26BZ01",
       "topic_number": "DV040",
@@ -46616,7 +46616,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-05-05T12:11:03.093865",
-    "last_updated": "2026-11-29T03:24:17.504167",
+    "last_updated": "2026-11-29T19:05:59.525123",
     "raw_data": {
       "baa_number": "DON26BZ01",
       "topic_number": "DV041",
@@ -46651,7 +46651,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-05-05T12:11:03.093949",
-    "last_updated": "2026-11-29T03:24:17.504209",
+    "last_updated": "2026-11-29T19:05:59.525162",
     "raw_data": {
       "baa_number": "DON26BZ01",
       "topic_number": "DV042",
@@ -46686,7 +46686,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-05-05T12:11:03.094031",
-    "last_updated": "2026-11-29T03:24:17.506328",
+    "last_updated": "2026-11-29T19:05:59.525205",
     "raw_data": {
       "baa_number": "DON26BZ01",
       "topic_number": "DV043",
@@ -46721,7 +46721,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-05-05T12:11:03.094113",
-    "last_updated": "2026-11-29T03:24:17.506401",
+    "last_updated": "2026-11-29T19:05:59.525246",
     "raw_data": {
       "baa_number": "DON26BZ01",
       "topic_number": "DV044",
@@ -50961,7 +50961,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-05-06T23:40:07.740739",
-    "last_updated": "2026-11-29T03:22:37.335485",
+    "last_updated": "2026-11-29T19:04:17.075206",
     "raw_data": {
       "id": "362278",
       "number": "PAR-27-029",
@@ -52385,7 +52385,7 @@
     "arctic_relevance_reasoning": "Excluded: Non-defense opportunity (social services, education, wildlife, etc.)",
     "arctic_keywords_found": [],
     "first_seen": "2026-05-07T23:42:26.457073",
-    "last_updated": "2026-11-29T03:22:31.820362",
+    "last_updated": "2026-11-29T19:04:11.561861",
     "raw_data": {
       "id": "362303",
       "number": "F26AS00084",
@@ -52467,7 +52467,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-05-07T23:42:31.462449",
-    "last_updated": "2026-11-29T03:22:36.837176",
+    "last_updated": "2026-11-29T19:04:16.579926",
     "raw_data": {
       "id": "359692",
       "number": "PAR-27-083",
@@ -52508,7 +52508,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-05-07T23:42:33.523186",
-    "last_updated": "2026-11-29T03:22:37.335511",
+    "last_updated": "2026-11-29T19:04:17.075231",
     "raw_data": {
       "id": "362313",
       "number": "RFA-DA-27-012",
@@ -54318,7 +54318,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-05-08T23:44:42.193676",
-    "last_updated": "2026-11-29T03:22:32.335116",
+    "last_updated": "2026-11-29T19:04:12.074296",
     "raw_data": {
       "id": "362325",
       "number": "ETA-TEGL-09-24-CH1",
@@ -60795,7 +60795,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-05-12T23:51:22.454653",
-    "last_updated": "2026-11-29T03:22:38.843292",
+    "last_updated": "2026-11-29T19:04:18.603415",
     "raw_data": {
       "id": "360654",
       "number": "RFA-OD-27-004",
@@ -63908,7 +63908,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-05-14T23:45:00.623830",
-    "last_updated": "2026-11-29T03:22:31.336366",
+    "last_updated": "2026-11-29T19:04:11.068033",
     "raw_data": {
       "id": "362395",
       "number": "R26AS00034",
@@ -64072,7 +64072,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-05-14T23:45:02.503564",
-    "last_updated": "2026-11-29T03:22:31.336114",
+    "last_updated": "2026-11-29T19:04:11.067802",
     "raw_data": {
       "id": "362396",
       "number": "R26AS00079",
@@ -64113,7 +64113,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-05-14T23:45:02.779857",
-    "last_updated": "2026-11-29T03:22:31.821356",
+    "last_updated": "2026-11-29T19:04:11.562842",
     "raw_data": {
       "id": "362394",
       "number": "R26AS00017",
@@ -72758,7 +72758,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-05-19T23:53:18.636664",
-    "last_updated": "2026-11-29T03:22:39.862866",
+    "last_updated": "2026-11-29T19:04:19.584371",
     "raw_data": {
       "id": "359650",
       "number": "RFA-ES-27-004",
@@ -74324,7 +74324,7 @@
     "arctic_relevance_reasoning": "Excluded: Non-defense opportunity (social services, education, wildlife, etc.)",
     "arctic_keywords_found": [],
     "first_seen": "2026-05-21T00:00:09.976234",
-    "last_updated": "2026-11-29T03:22:31.820498",
+    "last_updated": "2026-11-29T19:04:11.561988",
     "raw_data": {
       "id": "362498",
       "number": "F26AS00085",
@@ -74365,7 +74365,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-05-21T00:00:14.991988",
-    "last_updated": "2026-11-29T03:22:36.837044",
+    "last_updated": "2026-11-29T19:04:16.579798",
     "raw_data": {
       "id": "359696",
       "number": "RFA-DC-27-003",
@@ -74863,7 +74863,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-05-21T00:01:10.885191",
-    "last_updated": "2026-11-29T03:23:27.501456",
+    "last_updated": "2026-11-29T19:05:08.988353",
     "raw_data": {
       "source": "darpa_opportunities_page",
       "card_lines": [
@@ -85277,7 +85277,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-05-27T23:53:54.717449",
-    "last_updated": "2026-11-29T03:22:30.323502",
+    "last_updated": "2026-11-29T19:04:10.064447",
     "raw_data": {
       "id": "362575",
       "number": "PAR-28-025",
@@ -86978,7 +86978,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-05-29T00:00:46.759573",
-    "last_updated": "2026-11-29T03:22:41.343556",
+    "last_updated": "2026-11-29T19:04:21.091613",
     "raw_data": {
       "id": "359758",
       "number": "PA-27-101",
@@ -87039,7 +87039,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-05-29T00:00:46.759641",
-    "last_updated": "2026-11-29T03:22:41.343603",
+    "last_updated": "2026-11-29T19:04:21.091664",
     "raw_data": {
       "id": "359671",
       "number": "PA-27-100",
@@ -87120,7 +87120,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-05-29T00:00:46.759705",
-    "last_updated": "2026-11-29T03:22:41.343502",
+    "last_updated": "2026-11-29T19:04:21.091516",
     "raw_data": {
       "id": "359757",
       "number": "PA-27-102",
@@ -87191,7 +87191,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-05-29T00:00:46.759824",
-    "last_updated": "2026-11-29T03:22:41.343655",
+    "last_updated": "2026-11-29T19:04:21.091716",
     "raw_data": {
       "id": "359669",
       "number": "PAR-27-098",
@@ -96019,7 +96019,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-06-03T15:50:36.397141",
-    "last_updated": "2026-11-29T03:23:10.448942",
+    "last_updated": "2026-11-29T19:04:50.234803",
     "raw_data": {
       "component": "",
       "program": "SBIR",
@@ -99130,7 +99130,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-06-04T23:59:05.762952",
-    "last_updated": "2026-11-29T03:22:30.841782",
+    "last_updated": "2026-11-29T19:04:10.574604",
     "raw_data": {
       "id": "362681",
       "number": "FA955026S0001",
@@ -99212,7 +99212,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-06-04T23:59:11.299572",
-    "last_updated": "2026-11-29T03:22:36.357325",
+    "last_updated": "2026-11-29T19:04:16.092651",
     "raw_data": {
       "id": "358991",
       "number": "PAR-27-026",
@@ -99253,7 +99253,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-06-04T23:59:11.299657",
-    "last_updated": "2026-11-29T03:22:36.357404",
+    "last_updated": "2026-11-29T19:04:16.092729",
     "raw_data": {
       "id": "360626",
       "number": "RFA-DK-27-108",
@@ -104781,7 +104781,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-06-08T23:56:52.833984",
-    "last_updated": "2026-11-29T03:22:31.820969",
+    "last_updated": "2026-11-29T19:04:11.562468",
     "raw_data": {
       "id": "360446",
       "number": "PAR-27-024",
@@ -104904,7 +104904,7 @@
     "arctic_relevance_reasoning": "Excluded: Non-defense opportunity (social services, education, wildlife, etc.)",
     "arctic_keywords_found": [],
     "first_seen": "2026-06-08T23:57:00.344839",
-    "last_updated": "2026-11-29T03:22:40.351814",
+    "last_updated": "2026-11-29T19:04:20.102684",
     "raw_data": {
       "id": "362715",
       "number": "P26AS00125",
@@ -105548,7 +105548,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-06-09T13:46:32.479441",
-    "last_updated": "2026-11-29T03:22:38.344023",
+    "last_updated": "2026-11-29T19:04:18.087690",
     "raw_data": {
       "id": "362723",
       "number": "PAR-27-119",
@@ -107733,7 +107733,7 @@
     "arctic_relevance_reasoning": "Excluded: Non-defense opportunity (social services, education, wildlife, etc.)",
     "arctic_keywords_found": [],
     "first_seen": "2026-06-11T00:07:22.557726",
-    "last_updated": "2026-11-29T03:22:31.820674",
+    "last_updated": "2026-11-29T19:04:11.562162",
     "raw_data": {
       "id": "362749",
       "number": "F26AS00083",
@@ -107774,7 +107774,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-06-11T00:07:23.050132",
-    "last_updated": "2026-11-29T03:22:31.821218",
+    "last_updated": "2026-11-29T19:04:11.562724",
     "raw_data": {
       "id": "362755",
       "number": "R26AS00349",
@@ -107815,7 +107815,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-06-11T00:07:29.077755",
-    "last_updated": "2026-11-29T03:22:37.335582",
+    "last_updated": "2026-11-29T19:04:17.075300",
     "raw_data": {
       "id": "362752",
       "number": "PAR-27-109",
@@ -107856,7 +107856,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-06-11T00:07:29.077792",
-    "last_updated": "2026-11-29T03:22:37.335615",
+    "last_updated": "2026-11-29T19:04:17.075328",
     "raw_data": {
       "id": "362753",
       "number": "PAR-28-031",
@@ -107979,7 +107979,7 @@
     "arctic_relevance_reasoning": "Excluded: Non-defense opportunity (social services, education, wildlife, etc.)",
     "arctic_keywords_found": [],
     "first_seen": "2026-06-11T00:07:32.092059",
-    "last_updated": "2026-11-29T03:22:41.343748",
+    "last_updated": "2026-11-29T19:04:21.091806",
     "raw_data": {
       "id": "362364",
       "number": "PDR-2600-DC-0USP",
@@ -118391,7 +118391,7 @@
       "naval"
     ],
     "first_seen": "2026-06-18T14:14:37.180125",
-    "last_updated": "2026-11-29T03:22:34.831213",
+    "last_updated": "2026-11-29T19:04:14.569668",
     "raw_data": {
       "id": "362871",
       "number": "N0001426SF001",
@@ -118432,7 +118432,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-06-18T14:14:43.700675",
-    "last_updated": "2026-11-29T03:22:41.343702",
+    "last_updated": "2026-11-29T19:04:21.091762",
     "raw_data": {
       "id": "360613",
       "number": "PAR-27-055",
@@ -120469,7 +120469,7 @@
     "arctic_relevance_reasoning": "Excluded: Non-defense opportunity (social services, education, wildlife, etc.)",
     "arctic_keywords_found": [],
     "first_seen": "2026-06-19T23:57:41.577638",
-    "last_updated": "2026-11-29T03:22:31.821052",
+    "last_updated": "2026-11-29T19:04:11.562556",
     "raw_data": {
       "id": "362893",
       "number": "F26AS00104",
@@ -127051,7 +127051,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-06-24T23:56:43.064291",
-    "last_updated": "2026-11-29T03:22:37.841707",
+    "last_updated": "2026-11-29T19:04:17.580371",
     "raw_data": {
       "id": "362950",
       "number": "RFA-AI-28-007",
@@ -128883,7 +128883,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-06-26T13:15:17.373480",
-    "last_updated": "2026-11-29T03:22:34.339533",
+    "last_updated": "2026-11-29T19:04:14.071046",
     "raw_data": {
       "id": "362978",
       "number": "RFA-ES-28-002",
@@ -128924,7 +128924,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-06-26T13:15:17.373710",
-    "last_updated": "2026-11-29T03:22:34.339625",
+    "last_updated": "2026-11-29T19:04:14.071137",
     "raw_data": {
       "id": "362979",
       "number": "RFA-ES-28-003",
@@ -135682,7 +135682,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-07-01T13:36:27.381787",
-    "last_updated": "2026-11-29T03:23:10.448967",
+    "last_updated": "2026-11-29T19:04:50.234833",
     "raw_data": {
       "component": "",
       "program": "SBIR",
@@ -137318,7 +137318,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-07-02T00:01:03.191866",
-    "last_updated": "2026-11-29T03:22:37.842006",
+    "last_updated": "2026-11-29T19:04:17.580658",
     "raw_data": {
       "id": "363037",
       "number": "RFA-DK-28-114",
@@ -138670,7 +138670,7 @@
     "arctic_relevance_reasoning": "Excluded: Non-defense opportunity (social services, education, wildlife, etc.)",
     "arctic_keywords_found": [],
     "first_seen": "2026-07-02T23:54:38.809333",
-    "last_updated": "2026-11-29T03:22:37.841789",
+    "last_updated": "2026-11-29T19:04:17.580454",
     "raw_data": {
       "id": "363049",
       "number": "PAR-28-039",
@@ -138875,7 +138875,7 @@
     "arctic_relevance_reasoning": "Excluded: Non-defense opportunity (social services, education, wildlife, etc.)",
     "arctic_keywords_found": [],
     "first_seen": "2026-07-02T23:54:42.816595",
-    "last_updated": "2026-11-29T03:22:33.325426",
+    "last_updated": "2026-11-29T19:04:13.062485",
     "raw_data": {
       "id": "362880",
       "number": "OFH-2600-DC-021A",
@@ -153792,7 +153792,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-07-14T12:17:56.837324",
-    "last_updated": "2026-11-29T03:22:37.841756",
+    "last_updated": "2026-11-29T19:04:17.580408",
     "raw_data": {
       "id": "363169",
       "number": "RFA-CA-28-001",
@@ -156765,7 +156765,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-07-16T12:24:04.136868",
-    "last_updated": "2026-11-29T03:22:31.821260",
+    "last_updated": "2026-11-29T19:04:11.562763",
     "raw_data": {
       "id": "363151",
       "number": "DHS-26-MT-144-000-99",
@@ -156847,7 +156847,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-07-16T12:24:10.139960",
-    "last_updated": "2026-11-29T03:22:37.841820",
+    "last_updated": "2026-11-29T19:04:17.580488",
     "raw_data": {
       "id": "363204",
       "number": "PAR-28-045",
@@ -157677,7 +157677,7 @@
     "arctic_relevance_reasoning": "Excluded: Non-defense opportunity (social services, education, wildlife, etc.)",
     "arctic_keywords_found": [],
     "first_seen": "2026-07-16T23:46:32.448486",
-    "last_updated": "2026-11-29T03:22:40.351664",
+    "last_updated": "2026-11-29T19:04:20.102526",
     "raw_data": {
       "id": "363217",
       "number": "RFA-MD-27-001",
@@ -159029,7 +159029,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-07-17T23:40:54.836216",
-    "last_updated": "2026-11-29T03:22:30.841598",
+    "last_updated": "2026-11-29T19:04:10.574406",
     "raw_data": {
       "id": "363232",
       "number": "RFA-OH-27-045",
@@ -159234,7 +159234,7 @@
     "arctic_relevance_reasoning": "Excluded: Non-defense opportunity (social services, education, wildlife, etc.)",
     "arctic_keywords_found": [],
     "first_seen": "2026-07-17T23:41:04.366527",
-    "last_updated": "2026-11-29T03:22:40.352034",
+    "last_updated": "2026-11-29T19:04:20.102901",
     "raw_data": {
       "id": "363222",
       "number": "HHS-2027-ACF-ECD-TH-0003",
@@ -159901,7 +159901,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-07-18T11:56:32.762162",
-    "last_updated": "2026-11-29T03:22:37.842234",
+    "last_updated": "2026-11-29T19:04:17.580881",
     "raw_data": {
       "id": "363233",
       "number": "24-590",
@@ -162638,7 +162638,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-07-20T23:45:27.374185",
-    "last_updated": "2026-11-29T03:22:30.841171",
+    "last_updated": "2026-11-29T19:04:10.574039",
     "raw_data": {
       "id": "363242",
       "number": "DOT-HASS-FY26-DIIG",
@@ -162679,7 +162679,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-07-20T23:45:33.380637",
-    "last_updated": "2026-11-29T03:22:36.357966",
+    "last_updated": "2026-11-29T19:04:16.093285",
     "raw_data": {
       "id": "363250",
       "number": "PAR-28-006",
@@ -167574,7 +167574,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-07-24T23:54:05.899459",
-    "last_updated": "2026-11-29T03:22:37.335641",
+    "last_updated": "2026-11-29T19:04:17.075354",
     "raw_data": {
       "id": "363313",
       "number": "CDC-RFA-DD-27-0028",
@@ -167615,7 +167615,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-07-24T23:54:05.899523",
-    "last_updated": "2026-11-29T03:22:37.335667",
+    "last_updated": "2026-11-29T19:04:17.075382",
     "raw_data": {
       "id": "363310",
       "number": "CDC-RFA-PS-27-0239",
@@ -170745,7 +170745,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-07-27T23:52:58.557434",
-    "last_updated": "2026-11-29T03:22:37.335695",
+    "last_updated": "2026-11-29T19:04:17.075408",
     "raw_data": {
       "id": "363323",
       "number": "CDC-RFA-PS-27-0037",
@@ -172079,7 +172079,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-07-28T23:48:44.823952",
-    "last_updated": "2026-11-29T03:22:37.841674",
+    "last_updated": "2026-11-29T19:04:17.580338",
     "raw_data": {
       "id": "363360",
       "number": "RFA-DP-27-051",
@@ -173396,7 +173396,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-07-29T23:51:36.851903",
-    "last_updated": "2026-11-29T03:22:36.357774",
+    "last_updated": "2026-11-29T19:04:16.093088",
     "raw_data": {
       "id": "363389",
       "number": "CDC-RFA-PS-27-0061",
@@ -173993,7 +173993,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-07-30T12:48:29.133516",
-    "last_updated": "2026-11-29T03:22:37.841935",
+    "last_updated": "2026-11-29T19:04:17.580598",
     "raw_data": {
       "id": "363391",
       "number": "PAR-28-037",
@@ -174613,7 +174613,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-07-30T23:52:19.450665",
-    "last_updated": "2026-11-29T03:22:37.841907",
+    "last_updated": "2026-11-29T19:04:17.580571",
     "raw_data": {
       "id": "363398",
       "number": "CDC-RFA-CE-27-0039",
@@ -176079,7 +176079,7 @@
     "arctic_relevance_reasoning": "Excluded: Non-defense opportunity (social services, education, wildlife, etc.)",
     "arctic_keywords_found": [],
     "first_seen": "2026-07-31T23:51:17.900791",
-    "last_updated": "2026-11-29T03:22:30.323530",
+    "last_updated": "2026-11-29T19:04:10.064479",
     "raw_data": {
       "id": "363416",
       "number": "CDC-RFA-TO-23-00010101SUPP27",
@@ -176202,7 +176202,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-07-31T23:51:25.266311",
-    "last_updated": "2026-11-29T03:22:37.841848",
+    "last_updated": "2026-11-29T19:04:17.580516",
     "raw_data": {
       "id": "363410",
       "number": "HRSA-27-034",
@@ -176243,7 +176243,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-07-31T23:51:25.266365",
-    "last_updated": "2026-11-29T03:22:37.841878",
+    "last_updated": "2026-11-29T19:04:17.580544",
     "raw_data": {
       "id": "363415",
       "number": "HRSA-27-068",
@@ -179805,7 +179805,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-08-03T23:58:25.636329",
-    "last_updated": "2026-11-29T03:22:37.842388",
+    "last_updated": "2026-11-29T19:04:17.581016",
     "raw_data": {
       "id": "363450",
       "number": "HRSA-27-014",
@@ -180378,7 +180378,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-08-04T13:05:30.300145",
-    "last_updated": "2026-11-29T03:22:37.841967",
+    "last_updated": "2026-11-29T19:04:17.580628",
     "raw_data": {
       "id": "363454",
       "number": "RFA-DK-28-115",
@@ -181830,7 +181830,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-08-05T12:58:54.354376",
-    "last_updated": "2026-11-29T03:23:10.448994",
+    "last_updated": "2026-11-29T19:04:50.234857",
     "raw_data": {
       "component": "",
       "program": "SBIR",
@@ -181865,7 +181865,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-08-05T12:58:54.354416",
-    "last_updated": "2026-11-29T03:23:10.449012",
+    "last_updated": "2026-11-29T19:04:50.234876",
     "raw_data": {
       "component": "",
       "program": "STTR",
@@ -184179,7 +184179,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-08-05T23:45:42.021297",
-    "last_updated": "2026-11-29T03:22:31.336154",
+    "last_updated": "2026-11-29T19:04:11.067843",
     "raw_data": {
       "id": "363384",
       "number": "DFOP0018774",
@@ -184220,7 +184220,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-08-05T23:45:42.548704",
-    "last_updated": "2026-11-29T03:22:31.336409",
+    "last_updated": "2026-11-29T19:04:11.068077",
     "raw_data": {
       "id": "363381",
       "number": "DFOP0018770",
@@ -184261,7 +184261,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-08-05T23:45:43.027174",
-    "last_updated": "2026-11-29T03:22:31.820545",
+    "last_updated": "2026-11-29T19:04:11.562034",
     "raw_data": {
       "id": "363383",
       "number": "DFOP0018775",
@@ -185563,7 +185563,7 @@
     "arctic_relevance_reasoning": "Excluded: Non-defense opportunity (social services, education, wildlife, etc.)",
     "arctic_keywords_found": [],
     "first_seen": "2026-08-07T01:40:09.869913",
-    "last_updated": "2026-11-29T03:22:40.351922",
+    "last_updated": "2026-11-29T19:04:20.102791",
     "raw_data": {
       "id": "363494",
       "number": "HHS-2027-IHS-NUIBH-0001",
@@ -185604,7 +185604,7 @@
     "arctic_relevance_reasoning": "Excluded: Non-defense opportunity (social services, education, wildlife, etc.)",
     "arctic_keywords_found": [],
     "first_seen": "2026-08-07T01:40:09.869960",
-    "last_updated": "2026-11-29T03:22:40.352005",
+    "last_updated": "2026-11-29T19:04:20.102875",
     "raw_data": {
       "id": "363495",
       "number": "HHS-2027-IHS-PHN-0001",
@@ -185645,7 +185645,7 @@
     "arctic_relevance_reasoning": "Excluded: Non-defense opportunity (social services, education, wildlife, etc.)",
     "arctic_keywords_found": [],
     "first_seen": "2026-08-07T01:40:09.870041",
-    "last_updated": "2026-11-29T03:22:40.351978",
+    "last_updated": "2026-11-29T19:04:20.102848",
     "raw_data": {
       "id": "363496",
       "number": "HHS-2027-IHS-SPIP-0001",
@@ -185686,7 +185686,7 @@
     "arctic_relevance_reasoning": "Excluded: Non-defense opportunity (social services, education, wildlife, etc.)",
     "arctic_keywords_found": [],
     "first_seen": "2026-08-07T01:40:09.870081",
-    "last_updated": "2026-11-29T03:22:40.351949",
+    "last_updated": "2026-11-29T19:04:20.102818",
     "raw_data": {
       "id": "363503",
       "number": "HHS-2027-IHS-YRTC-0001",
@@ -190187,7 +190187,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-08-10T23:24:11.430834",
-    "last_updated": "2026-11-29T03:22:32.335158",
+    "last_updated": "2026-11-29T19:04:12.074338",
     "raw_data": {
       "id": "363526",
       "number": "NOFOAFRLAFOSR20260004",
@@ -191360,7 +191360,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-08-11T23:28:09.081332",
-    "last_updated": "2026-11-29T03:22:31.335919",
+    "last_updated": "2026-11-29T19:04:11.067608",
     "raw_data": {
       "id": "363530",
       "number": "NOFOAFRLAFOSR20260003",
@@ -194876,7 +194876,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-08-14T23:11:11.186401",
-    "last_updated": "2026-11-29T03:22:37.842259",
+    "last_updated": "2026-11-29T19:04:17.580907",
     "raw_data": {
       "id": "363591",
       "number": "CDC-RFA-JG-27-0069",
@@ -195604,7 +195604,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-08-15T11:25:00.531651",
-    "last_updated": "2026-11-29T03:22:32.833981",
+    "last_updated": "2026-11-29T19:04:12.562964",
     "raw_data": {
       "id": "361822",
       "number": "HHS-2026-ACF-ORR-ZU-0019",
@@ -198346,7 +198346,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-08-17T23:12:00.448759",
-    "last_updated": "2026-11-29T03:22:31.821093",
+    "last_updated": "2026-11-29T19:04:11.562597",
     "raw_data": {
       "id": "363633",
       "number": "DFOP0018819",
@@ -198387,7 +198387,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-08-17T23:12:01.467352",
-    "last_updated": "2026-11-29T03:22:34.339746",
+    "last_updated": "2026-11-29T19:04:14.071262",
     "raw_data": {
       "id": "363620",
       "number": "26-522",
@@ -198471,7 +198471,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-08-17T23:12:05.972623",
-    "last_updated": "2026-11-29T03:22:37.841581",
+    "last_updated": "2026-11-29T19:04:17.580248",
     "raw_data": {
       "id": "363625",
       "number": "CDC-RFA-DD-27-0065",
@@ -199734,7 +199734,7 @@
     "arctic_relevance_reasoning": "Excluded: Non-defense opportunity (social services, education, wildlife, etc.)",
     "arctic_keywords_found": [],
     "first_seen": "2026-08-18T23:11:24.660354",
-    "last_updated": "2026-11-29T03:22:40.352063",
+    "last_updated": "2026-11-29T19:04:20.102929",
     "raw_data": {
       "id": "363650",
       "number": "HHS-2027-IHS-BH2I-0001",
@@ -199775,7 +199775,7 @@
     "arctic_relevance_reasoning": "Excluded: Non-defense opportunity (social services, education, wildlife, etc.)",
     "arctic_keywords_found": [],
     "first_seen": "2026-08-18T23:11:24.660413",
-    "last_updated": "2026-11-29T03:22:40.352090",
+    "last_updated": "2026-11-29T19:04:20.102956",
     "raw_data": {
       "id": "363652",
       "number": "HHS-2027-IHS-SAPTA-0001",
@@ -199816,7 +199816,7 @@
     "arctic_relevance_reasoning": "Excluded: Non-defense opportunity (social services, education, wildlife, etc.)",
     "arctic_keywords_found": [],
     "first_seen": "2026-08-18T23:11:24.660470",
-    "last_updated": "2026-11-29T03:22:40.352119",
+    "last_updated": "2026-11-29T19:04:20.102984",
     "raw_data": {
       "id": "363653",
       "number": "HHS-2027-IHS-ZSI-0001",
@@ -201074,7 +201074,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-08-19T23:13:01.618134",
-    "last_updated": "2026-11-29T03:22:41.343425",
+    "last_updated": "2026-11-29T19:04:21.091384",
     "raw_data": {
       "id": "360611",
       "number": "PAR-27-054",
@@ -201115,7 +201115,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-08-19T23:13:01.619626",
-    "last_updated": "2026-11-29T03:22:32.334954",
+    "last_updated": "2026-11-29T19:04:12.074130",
     "raw_data": {
       "id": "360883",
       "number": "PAR-27-056",
@@ -203430,7 +203430,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-08-22T11:24:59.904023",
-    "last_updated": "2026-11-29T03:22:38.843710",
+    "last_updated": "2026-11-29T19:04:18.603836",
     "raw_data": {
       "id": "362672",
       "number": "RFA-DA-27-016",
@@ -205564,7 +205564,7 @@
     "arctic_relevance_reasoning": "Excluded: Non-defense opportunity (social services, education, wildlife, etc.)",
     "arctic_keywords_found": [],
     "first_seen": "2026-08-24T23:12:49.787048",
-    "last_updated": "2026-11-29T03:22:29.843609",
+    "last_updated": "2026-11-29T19:04:09.614652",
     "raw_data": {
       "id": "363697",
       "number": "HRSA-27-053",
@@ -205646,7 +205646,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-08-24T23:12:52.768953",
-    "last_updated": "2026-11-29T03:22:31.820588",
+    "last_updated": "2026-11-29T19:04:11.562077",
     "raw_data": {
       "id": "363692",
       "number": "NOAA-NMFS-FHQ-2027-33398",
@@ -206613,7 +206613,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-08-25T23:15:19.996680",
-    "last_updated": "2026-11-29T03:22:33.325230",
+    "last_updated": "2026-11-29T19:04:13.062301",
     "raw_data": {
       "id": "363715",
       "number": "ETA-TEGL-02-26",
@@ -211328,7 +211328,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-08-31T17:57:31.444702",
-    "last_updated": "2026-11-29T03:22:29.843813",
+    "last_updated": "2026-11-29T19:04:09.614862",
     "raw_data": {
       "id": "363749",
       "number": "CDC-RFA-JG-27-0070",
@@ -211410,7 +211410,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-08-31T17:57:34.443325",
-    "last_updated": "2026-11-29T03:22:32.334410",
+    "last_updated": "2026-11-29T19:04:12.073600",
     "raw_data": {
       "id": "360398",
       "number": "RFA-NS-27-002",
@@ -212553,7 +212553,7 @@
     "arctic_relevance_reasoning": "Excluded: Non-defense opportunity (social services, education, wildlife, etc.)",
     "arctic_keywords_found": [],
     "first_seen": "2026-09-01T15:26:08.826669",
-    "last_updated": "2026-11-29T03:22:32.334791",
+    "last_updated": "2026-11-29T19:04:12.073968",
     "raw_data": {
       "id": "361418",
       "number": "USDA-FS-2026-GLRI-CFP",
@@ -212594,7 +212594,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-09-01T15:26:08.826712",
-    "last_updated": "2026-11-29T03:22:32.334818",
+    "last_updated": "2026-11-29T19:04:12.073994",
     "raw_data": {
       "id": "359266",
       "number": "PDS-ATHENS-FY25-01",
@@ -212676,7 +212676,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-09-01T15:26:08.826907",
-    "last_updated": "2026-11-29T03:22:32.334871",
+    "last_updated": "2026-11-29T19:04:12.074045",
     "raw_data": {
       "id": "362086",
       "number": "PAS-TUNIS- APS FY2026",
@@ -212758,7 +212758,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-09-01T15:26:08.827146",
-    "last_updated": "2026-11-29T03:22:32.334994",
+    "last_updated": "2026-11-29T19:04:12.074171",
     "raw_data": {
       "id": "360393",
       "number": "PAR-28-062",
@@ -212922,7 +212922,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-09-01T15:26:08.827574",
-    "last_updated": "2026-11-29T03:22:32.335202",
+    "last_updated": "2026-11-29T19:04:12.074385",
     "raw_data": {
       "id": "359649",
       "number": "RFA-DC-27-004",
@@ -213013,7 +213013,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-09-01T15:26:08.827691",
-    "last_updated": "2026-11-29T03:22:32.833138",
+    "last_updated": "2026-11-29T19:04:12.562099",
     "raw_data": {
       "id": "359862",
       "number": "PAR-26-121",
@@ -213095,7 +213095,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-09-01T15:26:08.827807",
-    "last_updated": "2026-11-29T03:22:32.833189",
+    "last_updated": "2026-11-29T19:04:12.562149",
     "raw_data": {
       "id": "363729",
       "number": "NOAA-NMFS-SE-2027-33642",
@@ -213639,7 +213639,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-09-01T15:27:05.105582",
-    "last_updated": "2026-11-29T03:23:27.501545",
+    "last_updated": "2026-11-29T19:05:08.988466",
     "raw_data": {
       "source": "darpa_opportunities_page",
       "card_lines": [
@@ -214408,7 +214408,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-09-02T00:39:33.638157",
-    "last_updated": "2026-11-29T03:23:27.501626",
+    "last_updated": "2026-11-29T19:05:08.988562",
     "raw_data": {
       "source": "darpa_opportunities_page",
       "card_lines": [
@@ -214645,7 +214645,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-09-02T15:01:45.734884",
-    "last_updated": "2026-11-29T03:22:32.833395",
+    "last_updated": "2026-11-29T19:04:12.562330",
     "raw_data": {
       "id": "358859",
       "number": "RFA-NS-27-001",
@@ -217817,7 +217817,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-09-03T14:56:23.433796",
-    "last_updated": "2026-11-29T03:22:32.833815",
+    "last_updated": "2026-11-29T19:04:12.562801",
     "raw_data": {
       "id": "361554",
       "number": "DFOP0017204",
@@ -217858,7 +217858,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-09-03T14:56:23.433880",
-    "last_updated": "2026-11-29T03:22:39.345431",
+    "last_updated": "2026-11-29T19:04:19.081022",
     "raw_data": {
       "id": "363745",
       "number": "FA955026S0002",
@@ -219136,7 +219136,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-09-04T14:52:55.995388",
-    "last_updated": "2026-11-29T03:22:32.833480",
+    "last_updated": "2026-11-29T19:04:12.562433",
     "raw_data": {
       "id": "361104",
       "number": "PAR-27-069",
@@ -220853,7 +220853,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-09-05T13:47:12.086162",
-    "last_updated": "2026-11-29T03:22:39.345527",
+    "last_updated": "2026-11-29T19:04:19.081114",
     "raw_data": {
       "id": "360918",
       "number": "PAR-25-444",
@@ -220894,7 +220894,7 @@
     "arctic_relevance_reasoning": "Excluded: Non-defense opportunity (social services, education, wildlife, etc.)",
     "arctic_keywords_found": [],
     "first_seen": "2026-09-05T13:47:12.086245",
-    "last_updated": "2026-11-29T03:22:39.345574",
+    "last_updated": "2026-11-29T19:04:19.081156",
     "raw_data": {
       "id": "363699",
       "number": "F26AS00105",
@@ -224838,7 +224838,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-09-08T15:01:29.352103",
-    "last_updated": "2026-11-29T03:22:39.862812",
+    "last_updated": "2026-11-29T19:04:19.584319",
     "raw_data": {
       "id": "361159",
       "number": "PA-27-036",
@@ -224904,7 +224904,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-09-08T15:01:30.353552",
-    "last_updated": "2026-11-29T03:22:40.849862",
+    "last_updated": "2026-11-29T19:04:20.589847",
     "raw_data": {
       "id": "363804",
       "number": "RD-RBS-26-03-MPPEP",
@@ -226531,7 +226531,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-09-09T15:03:58.259100",
-    "last_updated": "2026-11-29T03:22:39.345621",
+    "last_updated": "2026-11-29T19:04:19.081199",
     "raw_data": {
       "id": "360532",
       "number": "PAR-27-022",
@@ -227889,7 +227889,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-09-10T14:56:37.932047",
-    "last_updated": "2026-11-29T03:22:39.345666",
+    "last_updated": "2026-11-29T19:04:19.081241",
     "raw_data": {
       "id": "360909",
       "number": "PAR-27-112",
@@ -228637,7 +228637,7 @@
     "arctic_relevance_reasoning": "Excluded: Non-defense opportunity (social services, education, wildlife, etc.)",
     "arctic_keywords_found": [],
     "first_seen": "2026-09-11T00:38:44.200315",
-    "last_updated": "2026-11-29T03:22:34.831165",
+    "last_updated": "2026-11-29T19:04:14.569618",
     "raw_data": {
       "id": "363846",
       "number": "USDA-NIFA-HSI-011903",
@@ -229462,7 +229462,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-09-11T14:56:22.304266",
-    "last_updated": "2026-11-29T03:22:32.833688",
+    "last_updated": "2026-11-29T19:04:12.562677",
     "raw_data": {
       "id": "360593",
       "number": "PAR-27-032",
@@ -230401,7 +230401,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-09-12T00:46:04.136084",
-    "last_updated": "2026-11-29T03:22:38.843666",
+    "last_updated": "2026-11-29T19:04:18.603792",
     "raw_data": {
       "id": "363815",
       "number": "DE-FOA-0003647",
@@ -233908,7 +233908,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-09-14T16:53:33.288020",
-    "last_updated": "2026-11-29T03:22:39.345807",
+    "last_updated": "2026-11-29T19:04:19.081373",
     "raw_data": {
       "id": "349554",
       "number": "FA2391-23-S-2403",
@@ -234611,7 +234611,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-09-15T01:03:02.941357",
-    "last_updated": "2026-11-29T03:22:37.841636",
+    "last_updated": "2026-11-29T19:04:17.580300",
     "raw_data": {
       "id": "363857",
       "number": "RFA-RM-28-014",
@@ -237471,7 +237471,7 @@
     "arctic_relevance_reasoning": "Excluded: Non-defense opportunity (social services, education, wildlife, etc.)",
     "arctic_keywords_found": [],
     "first_seen": "2026-09-17T00:57:05.651977",
-    "last_updated": "2026-11-29T03:22:36.357357",
+    "last_updated": "2026-11-29T19:04:16.092681",
     "raw_data": {
       "id": "363878",
       "number": "PDR-2600-DC-0006",
@@ -238234,7 +238234,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-09-17T15:29:10.312966",
-    "last_updated": "2026-11-29T03:22:32.834071",
+    "last_updated": "2026-11-29T19:04:12.563048",
     "raw_data": {
       "id": "363880",
       "number": "20261209-EDK-EDU",
@@ -239735,7 +239735,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-09-18T14:52:30.607313",
-    "last_updated": "2026-11-29T03:22:33.325319",
+    "last_updated": "2026-11-29T19:04:13.062368",
     "raw_data": {
       "id": "360261",
       "number": "FA238424S2334",
@@ -239776,7 +239776,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-09-18T14:52:30.607345",
-    "last_updated": "2026-11-29T03:22:33.325377",
+    "last_updated": "2026-11-29T19:04:13.062421",
     "raw_data": {
       "id": "360262",
       "number": "FA238424S2335",
@@ -245027,7 +245027,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-09-22T01:20:33.814682",
-    "last_updated": "2026-11-29T03:22:30.841714",
+    "last_updated": "2026-11-29T19:04:10.574536",
     "raw_data": {
       "id": "363899",
       "number": "NOFOAFRLAFOSR20260002",
@@ -245068,7 +245068,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-09-22T01:20:33.814727",
-    "last_updated": "2026-11-29T03:22:30.841756",
+    "last_updated": "2026-11-29T19:04:10.574578",
     "raw_data": {
       "id": "363905",
       "number": "W911NF26S1000",
@@ -245111,7 +245111,7 @@
       "naval"
     ],
     "first_seen": "2026-09-22T01:20:33.814773",
-    "last_updated": "2026-11-29T03:22:30.841671",
+    "last_updated": "2026-11-29T19:04:10.574493",
     "raw_data": {
       "id": "363906",
       "number": "N0001426SF002",
@@ -248063,7 +248063,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-09-24T00:57:27.471437",
-    "last_updated": "2026-11-29T03:22:29.613283",
+    "last_updated": "2026-11-29T19:04:09.396494",
     "raw_data": {
       "id": "363929",
       "number": "NOAA-NMFS-PRPO-2026-31863",
@@ -248797,7 +248797,7 @@
     "arctic_relevance_reasoning": "Excluded: Non-defense opportunity (social services, education, wildlife, etc.)",
     "arctic_keywords_found": [],
     "first_seen": "2026-09-24T15:45:47.591289",
-    "last_updated": "2026-11-29T03:22:31.335620",
+    "last_updated": "2026-11-29T19:04:11.067275",
     "raw_data": {
       "id": "363936",
       "number": "EPA-OAR-OTAQ-26-01",
@@ -250682,7 +250682,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-09-25T15:47:33.584339",
-    "last_updated": "2026-11-29T03:23:27.501703",
+    "last_updated": "2026-11-29T19:05:08.988646",
     "raw_data": {
       "source": "darpa_opportunities_page",
       "card_lines": [
@@ -250936,7 +250936,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-09-26T01:01:28.725577",
-    "last_updated": "2026-11-29T03:22:32.334703",
+    "last_updated": "2026-11-29T19:04:12.073883",
     "raw_data": {
       "id": "363958",
       "number": "NOAA-NOS-NCCOS-2026-32934",
@@ -250977,7 +250977,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-09-26T01:01:32.248352",
-    "last_updated": "2026-11-29T03:22:36.357223",
+    "last_updated": "2026-11-29T19:04:16.092566",
     "raw_data": {
       "id": "361275",
       "number": "PAR-28-056",
@@ -251018,7 +251018,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-09-26T01:01:32.746390",
-    "last_updated": "2026-11-29T03:22:36.836906",
+    "last_updated": "2026-11-29T19:04:16.579666",
     "raw_data": {
       "id": "361276",
       "number": "PAR-28-057",
@@ -254852,7 +254852,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-09-28T18:34:03.998053",
-    "last_updated": "2026-11-29T03:23:27.501783",
+    "last_updated": "2026-11-29T19:05:08.988743",
     "raw_data": {
       "source": "darpa_opportunities_page",
       "card_lines": [
@@ -256441,7 +256441,7 @@
     "arctic_relevance_reasoning": "Excluded: Non-defense opportunity (social services, education, wildlife, etc.)",
     "arctic_keywords_found": [],
     "first_seen": "2026-09-30T01:42:45.561863",
-    "last_updated": "2026-11-29T03:22:30.842114",
+    "last_updated": "2026-11-29T19:04:10.574934",
     "raw_data": {
       "id": "363992",
       "number": "F26AS00023",
@@ -257189,7 +257189,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-09-30T16:44:47.693200",
-    "last_updated": "2026-11-29T03:22:30.842155",
+    "last_updated": "2026-11-29T19:04:10.574976",
     "raw_data": {
       "id": "363993",
       "number": "DE-FOA-0003665",
@@ -258026,7 +258026,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-10-01T01:39:04.082852",
-    "last_updated": "2026-11-29T03:22:31.821397",
+    "last_updated": "2026-11-29T19:04:11.562883",
     "raw_data": {
       "id": "360402",
       "number": "RFA-NS-28-010",
@@ -260388,7 +260388,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-10-02T16:34:31.648089",
-    "last_updated": "2026-11-29T03:22:37.842316",
+    "last_updated": "2026-11-29T19:04:17.580948",
     "raw_data": {
       "id": "359325",
       "number": "23-589",
@@ -264201,7 +264201,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-10-05T19:38:59.206329",
-    "last_updated": "2026-11-29T03:22:40.849926",
+    "last_updated": "2026-11-29T19:04:20.589906",
     "raw_data": {
       "id": "364026",
       "number": "DE-FOA-0003577",
@@ -264640,7 +264640,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-10-05T19:39:47.049092",
-    "last_updated": "2026-11-29T03:23:27.501859",
+    "last_updated": "2026-11-29T19:05:08.988824",
     "raw_data": {
       "source": "darpa_opportunities_page",
       "card_lines": [
@@ -265558,7 +265558,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-10-06T17:05:57.461136",
-    "last_updated": "2026-11-29T03:22:30.841228",
+    "last_updated": "2026-11-29T19:04:10.574092",
     "raw_data": {
       "id": "364027",
       "number": "RFA-AI-28-020",
@@ -266233,7 +266233,7 @@
     "arctic_relevance_reasoning": "Excluded: Non-defense opportunity (social services, education, wildlife, etc.)",
     "arctic_keywords_found": [],
     "first_seen": "2026-10-07T01:52:54.674721",
-    "last_updated": "2026-11-29T03:22:30.841626",
+    "last_updated": "2026-11-29T19:04:10.574433",
     "raw_data": {
       "id": "364031",
       "number": "PIH-2600-DC-0023",
@@ -266274,7 +266274,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-10-07T01:53:00.687751",
-    "last_updated": "2026-11-29T03:22:36.837219",
+    "last_updated": "2026-11-29T19:04:16.579969",
     "raw_data": {
       "id": "360873",
       "number": "RFA-AI-27-018",
@@ -267339,7 +267339,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-10-07T17:44:11.580363",
-    "last_updated": "2026-11-29T03:23:10.449033",
+    "last_updated": "2026-11-29T19:04:50.234896",
     "raw_data": {
       "component": "",
       "program": "SBIR",
@@ -269284,7 +269284,7 @@
     "arctic_relevance_reasoning": "Excluded: Non-defense opportunity (social services, education, wildlife, etc.)",
     "arctic_keywords_found": [],
     "first_seen": "2026-10-08T17:47:54.811093",
-    "last_updated": "2026-11-29T03:22:35.357594",
+    "last_updated": "2026-11-29T19:04:15.072034",
     "raw_data": {
       "id": "364033",
       "number": "DE-FOA-0003673",
@@ -269325,7 +269325,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-10-08T17:47:59.329737",
-    "last_updated": "2026-11-29T03:22:39.862741",
+    "last_updated": "2026-11-29T19:04:19.584251",
     "raw_data": {
       "id": "360048",
       "number": "RFA-DA-28-011",
@@ -270773,7 +270773,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-10-09T17:23:35.848585",
-    "last_updated": "2026-11-29T03:22:31.820719",
+    "last_updated": "2026-11-29T19:04:11.562203",
     "raw_data": {
       "id": "360562",
       "number": "RFA-DA-28-013",
@@ -270814,7 +270814,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-10-09T17:23:35.849507",
-    "last_updated": "2026-11-29T03:22:31.821011",
+    "last_updated": "2026-11-29T19:04:11.562511",
     "raw_data": {
       "id": "359170",
       "number": "RFA-HG-27-010",
@@ -270896,7 +270896,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-10-09T17:23:36.835450",
-    "last_updated": "2026-11-29T03:22:32.833858",
+    "last_updated": "2026-11-29T19:04:12.562843",
     "raw_data": {
       "id": "358854",
       "number": "RFA-HG-27-007",
@@ -276908,7 +276908,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-10-14T01:28:13.586335",
-    "last_updated": "2026-11-29T03:22:32.833238",
+    "last_updated": "2026-11-29T19:04:12.562194",
     "raw_data": {
       "id": "364069",
       "number": "NOAA-NESDIS-NESDISPO-2027-33921",
@@ -278891,7 +278891,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-10-15T01:03:21.654750",
-    "last_updated": "2026-11-29T03:23:27.502756",
+    "last_updated": "2026-11-29T19:05:08.989727",
     "raw_data": {
       "source": "darpa_opportunities_page",
       "card_lines": [
@@ -279866,7 +279866,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-10-16T00:52:22.040335",
-    "last_updated": "2026-11-29T03:22:32.833521",
+    "last_updated": "2026-11-29T19:04:12.562500",
     "raw_data": {
       "id": "359941",
       "number": "PAR-28-091",
@@ -279908,7 +279908,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-10-16T00:52:28.519160",
-    "last_updated": "2026-11-29T03:22:38.843751",
+    "last_updated": "2026-11-29T19:04:18.603878",
     "raw_data": {
       "id": "361134",
       "number": "RFA-CA-28-004",
@@ -279949,7 +279949,7 @@
     "arctic_relevance_reasoning": "Excluded: Non-defense opportunity (social services, education, wildlife, etc.)",
     "arctic_keywords_found": [],
     "first_seen": "2026-10-16T00:52:29.528427",
-    "last_updated": "2026-11-29T03:22:40.352146",
+    "last_updated": "2026-11-29T19:04:20.103010",
     "raw_data": {
       "id": "363651",
       "number": "HHS-2027-IHS-HLY-0001",
@@ -280730,7 +280730,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-10-16T15:19:01.766605",
-    "last_updated": "2026-11-29T03:22:32.335076",
+    "last_updated": "2026-11-29T19:04:12.074256",
     "raw_data": {
       "id": "364098",
       "number": "20261209-GE-GI-BP-BR-GGX",
@@ -281477,7 +281477,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-10-17T00:53:04.490711",
-    "last_updated": "2026-11-29T03:22:32.833605",
+    "last_updated": "2026-11-29T19:04:12.562593",
     "raw_data": {
       "id": "364099",
       "number": "NOAA-NMFS-FHQ-2027-33600",
@@ -281518,7 +281518,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-10-17T00:53:11.497234",
-    "last_updated": "2026-11-29T03:22:39.345480",
+    "last_updated": "2026-11-29T19:04:19.081070",
     "raw_data": {
       "id": "364087",
       "number": "ED-GRANTS-101526-002",
@@ -284542,7 +284542,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-10-19T17:23:19.176032",
-    "last_updated": "2026-11-29T03:22:37.842165",
+    "last_updated": "2026-11-29T19:04:17.580814",
     "raw_data": {
       "id": "364113",
       "number": "HHS-2027-ACL-AOA-ADPI-0008",
@@ -285760,7 +285760,7 @@
     "arctic_relevance_reasoning": "Excluded: Non-defense opportunity (social services, education, wildlife, etc.)",
     "arctic_keywords_found": [],
     "first_seen": "2026-10-20T15:35:35.440117",
-    "last_updated": "2026-11-29T03:22:30.842069",
+    "last_updated": "2026-11-29T19:04:10.574891",
     "raw_data": {
       "id": "364125",
       "number": "EPA-I-R1-SNEP-2026A",
@@ -285801,7 +285801,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-10-20T15:35:43.951037",
-    "last_updated": "2026-11-29T03:22:39.862918",
+    "last_updated": "2026-11-29T19:04:19.584422",
     "raw_data": {
       "id": "360869",
       "number": "PAR-28-090",
@@ -285861,7 +285861,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-10-20T15:35:43.951069",
-    "last_updated": "2026-11-29T03:22:39.862968",
+    "last_updated": "2026-11-29T19:04:19.584481",
     "raw_data": {
       "id": "360905",
       "number": "RFA-CA-28-013",
@@ -286537,7 +286537,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-10-21T01:05:12.748536",
-    "last_updated": "2026-11-29T03:22:30.323088",
+    "last_updated": "2026-11-29T19:04:10.064022",
     "raw_data": {
       "id": "364130",
       "number": "NOAA-OAR-BAA-2027-33939",
@@ -286578,7 +286578,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-10-22T01:04:23.825038",
-    "last_updated": "2026-11-29T03:22:32.334533",
+    "last_updated": "2026-11-29T19:04:12.073714",
     "raw_data": {
       "source": "darpa_opportunities_page",
       "card_lines": [
@@ -287302,7 +287302,7 @@
     "arctic_relevance_reasoning": "Excluded: Non-defense opportunity (social services, education, wildlife, etc.)",
     "arctic_keywords_found": [],
     "first_seen": "2026-10-21T15:53:09.493727",
-    "last_updated": "2026-11-29T03:22:31.335568",
+    "last_updated": "2026-11-29T19:04:11.067225",
     "raw_data": {
       "id": "364133",
       "number": "F26AS00088",
@@ -288601,7 +288601,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-10-22T15:57:42.559650",
-    "last_updated": "2026-11-29T03:22:31.821313",
+    "last_updated": "2026-11-29T19:04:11.562803",
     "raw_data": {
       "id": "364124",
       "number": "DHS-26-MT-029-000-98",
@@ -292872,7 +292872,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-10-26T17:12:05.769306",
-    "last_updated": "2026-11-29T03:22:32.334912",
+    "last_updated": "2026-11-29T19:04:12.074088",
     "raw_data": {
       "id": "364147",
       "number": "DFOP0020010",
@@ -293499,7 +293499,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-10-27T01:43:39.019969",
-    "last_updated": "2026-11-29T03:22:32.335035",
+    "last_updated": "2026-11-29T19:04:12.074214",
     "raw_data": {
       "id": "364149",
       "number": "DFOP0019929",
@@ -293540,7 +293540,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-10-27T01:43:44.048567",
-    "last_updated": "2026-11-29T03:22:37.842192",
+    "last_updated": "2026-11-29T19:04:17.580840",
     "raw_data": {
       "id": "364153",
       "number": "HHS-2027-ACL-AOD-DNDP-0016",
@@ -294860,7 +294860,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-10-28T01:52:43.367485",
-    "last_updated": "2026-11-29T03:22:34.339592",
+    "last_updated": "2026-11-29T19:04:14.071105",
     "raw_data": {
       "id": "364160",
       "number": "NOAA-OAR-CPO-2027-33392",
@@ -295387,7 +295387,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-10-28T17:03:56.049553",
-    "last_updated": "2026-11-29T03:22:29.843195",
+    "last_updated": "2026-11-29T19:04:09.614239",
     "raw_data": {
       "id": "364164",
       "number": "USDA-FNA-CN-HTH-NSLP-EAG-2027",
@@ -295428,7 +295428,7 @@
     "arctic_relevance_reasoning": "Excluded: Non-defense opportunity (social services, education, wildlife, etc.)",
     "arctic_keywords_found": [],
     "first_seen": "2026-10-28T17:03:57.520803",
-    "last_updated": "2026-11-29T03:22:31.336072",
+    "last_updated": "2026-11-29T19:04:11.067759",
     "raw_data": {
       "id": "364144",
       "number": "USDA-FS-2026-LSR",
@@ -295469,7 +295469,7 @@
     "arctic_relevance_reasoning": "Excluded: Non-defense opportunity (social services, education, wildlife, etc.)",
     "arctic_keywords_found": [],
     "first_seen": "2026-10-28T17:03:58.011310",
-    "last_updated": "2026-11-29T03:22:31.820762",
+    "last_updated": "2026-11-29T19:04:11.562245",
     "raw_data": {
       "id": "364145",
       "number": "USDA-FS-2026-LSR-TRIBAL",
@@ -295551,7 +295551,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-10-28T17:04:05.036058",
-    "last_updated": "2026-11-29T03:22:38.843165",
+    "last_updated": "2026-11-29T19:04:18.603297",
     "raw_data": {
       "id": "364165",
       "number": "FA955027S0002",
@@ -296009,7 +296009,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-10-28T17:04:59.499397",
-    "last_updated": "2026-11-29T03:23:27.501947",
+    "last_updated": "2026-11-29T19:05:08.988910",
     "raw_data": {
       "source": "darpa_opportunities_page",
       "card_lines": [
@@ -296776,7 +296776,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-10-29T17:21:36.526821",
-    "last_updated": "2026-11-29T03:22:31.335666",
+    "last_updated": "2026-11-29T19:04:11.067321",
     "raw_data": {
       "id": "364171",
       "number": "FM-CCFP-27-001",
@@ -296817,7 +296817,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-10-29T17:21:42.044145",
-    "last_updated": "2026-11-29T03:22:36.836837",
+    "last_updated": "2026-11-29T19:04:16.579597",
     "raw_data": {
       "id": "358954",
       "number": "RFA-RM-27-008",
@@ -297346,7 +297346,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-10-30T02:13:56.201860",
-    "last_updated": "2026-11-29T03:22:30.323043",
+    "last_updated": "2026-11-29T19:04:10.063977",
     "raw_data": {
       "id": "364142",
       "number": "NOAA-NOS-MB-2027-33927",
@@ -297387,7 +297387,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-10-30T02:14:01.208579",
-    "last_updated": "2026-11-29T03:22:34.831058",
+    "last_updated": "2026-11-29T19:04:14.569513",
     "raw_data": {
       "id": "364172",
       "number": "FA955027S0001",
@@ -297916,7 +297916,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-10-30T16:58:21.406708",
-    "last_updated": "2026-11-29T03:22:30.841481",
+    "last_updated": "2026-11-29T19:04:10.574290",
     "raw_data": {
       "id": "364178",
       "number": "G27AS00081",
@@ -297957,7 +297957,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-10-30T16:58:21.406739",
-    "last_updated": "2026-11-29T03:22:30.841526",
+    "last_updated": "2026-11-29T19:04:10.574335",
     "raw_data": {
       "id": "364180",
       "number": "G27AS00083",
@@ -298039,7 +298039,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-10-30T16:58:25.410776",
-    "last_updated": "2026-11-29T03:22:34.339883",
+    "last_updated": "2026-11-29T19:04:14.071397",
     "raw_data": {
       "id": "364179",
       "number": "G27AS00082",
@@ -298080,7 +298080,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-10-30T16:58:25.410807",
-    "last_updated": "2026-11-29T03:22:34.339831",
+    "last_updated": "2026-11-29T19:04:14.071349",
     "raw_data": {
       "id": "364177",
       "number": "G27AS00076",
@@ -298121,7 +298121,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-10-30T16:58:25.410859",
-    "last_updated": "2026-11-29T03:22:34.339790",
+    "last_updated": "2026-11-29T19:04:14.071307",
     "raw_data": {
       "id": "364181",
       "number": "G27AS00084",
@@ -298203,7 +298203,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-10-30T16:58:26.387303",
-    "last_updated": "2026-11-29T03:22:35.357485",
+    "last_updated": "2026-11-29T19:04:15.071927",
     "raw_data": {
       "id": "364174",
       "number": "DE-FOA-0003641",
@@ -298643,7 +298643,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-10-30T16:59:18.238271",
-    "last_updated": "2026-11-29T03:23:27.502029",
+    "last_updated": "2026-11-29T19:05:08.988992",
     "raw_data": {
       "source": "darpa_opportunities_page",
       "card_lines": [
@@ -301247,7 +301247,7 @@
     "arctic_relevance_reasoning": "Excluded: Non-defense opportunity (social services, education, wildlife, etc.)",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-02T20:40:51.168121",
-    "last_updated": "2026-11-29T03:22:31.335759",
+    "last_updated": "2026-11-29T19:04:11.067419",
     "raw_data": {
       "id": "364198",
       "number": "EPA-OLEM-OBLR-26-02",
@@ -301288,7 +301288,7 @@
     "arctic_relevance_reasoning": "Excluded: Non-defense opportunity (social services, education, wildlife, etc.)",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-02T20:40:51.168183",
-    "last_updated": "2026-11-29T03:22:31.335714",
+    "last_updated": "2026-11-29T19:04:11.067372",
     "raw_data": {
       "id": "364200",
       "number": "EPA-OLEM-OBLR-26-04",
@@ -301329,7 +301329,7 @@
     "arctic_relevance_reasoning": "Excluded: Non-defense opportunity (social services, education, wildlife, etc.)",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-02T20:40:51.168237",
-    "last_updated": "2026-11-29T03:22:31.335844",
+    "last_updated": "2026-11-29T19:04:11.067530",
     "raw_data": {
       "id": "364199",
       "number": "EPA-OLEM-OBLR-26-03",
@@ -301370,7 +301370,7 @@
     "arctic_relevance_reasoning": "Excluded: Non-defense opportunity (social services, education, wildlife, etc.)",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-02T20:40:51.168290",
-    "last_updated": "2026-11-29T03:22:31.335802",
+    "last_updated": "2026-11-29T19:04:11.067486",
     "raw_data": {
       "id": "364201",
       "number": "EPA-OLEM-OBLR-26-05",
@@ -301411,7 +301411,7 @@
     "arctic_relevance_reasoning": "Excluded: Non-defense opportunity (social services, education, wildlife, etc.)",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-02T20:40:51.168430",
-    "last_updated": "2026-11-29T03:22:31.336004",
+    "last_updated": "2026-11-29T19:04:11.067690",
     "raw_data": {
       "id": "364202",
       "number": "EPA-OLEM-OBLR-26-06",
@@ -301452,7 +301452,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-02T20:40:51.168726",
-    "last_updated": "2026-11-29T03:22:31.336281",
+    "last_updated": "2026-11-29T19:04:11.067966",
     "raw_data": {
       "id": "364196",
       "number": "G27AS00381",
@@ -301493,7 +301493,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-02T20:40:56.674216",
-    "last_updated": "2026-11-29T03:22:37.842361",
+    "last_updated": "2026-11-29T19:04:17.580988",
     "raw_data": {
       "id": "364194",
       "number": "G27AS00090",
@@ -301534,7 +301534,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-02T20:40:59.171910",
-    "last_updated": "2026-11-29T03:22:39.345108",
+    "last_updated": "2026-11-29T19:04:19.080736",
     "raw_data": {
       "id": "364134",
       "number": "HHS-2027-ACF-ORR-ZU-0045",
@@ -302592,7 +302592,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-03T18:18:25.740856",
-    "last_updated": "2026-11-29T03:22:32.833288",
+    "last_updated": "2026-11-29T19:04:12.562241",
     "raw_data": {
       "id": "360625",
       "number": "RFA-DK-28-213",
@@ -302633,7 +302633,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-03T18:18:31.252997",
-    "last_updated": "2026-11-29T03:22:38.343987",
+    "last_updated": "2026-11-29T19:04:18.087655",
     "raw_data": {
       "id": "360946",
       "number": "PAR-28-042",
@@ -303698,7 +303698,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-04T18:45:37.377852",
-    "last_updated": "2026-11-29T03:22:39.345183",
+    "last_updated": "2026-11-29T19:04:19.080809",
     "raw_data": {
       "id": "362952",
       "number": "RFA-AI-28-014",
@@ -304028,7 +304028,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-04T18:46:10.822430",
-    "last_updated": "2026-11-29T03:23:10.449049",
+    "last_updated": "2026-11-29T19:04:50.234912",
     "raw_data": {
       "component": "",
       "program": "SBIR",
@@ -304063,7 +304063,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-04T18:46:10.822457",
-    "last_updated": "2026-11-29T03:23:10.449066",
+    "last_updated": "2026-11-29T19:04:50.234929",
     "raw_data": {
       "component": "",
       "program": "SBIR",
@@ -304100,7 +304100,7 @@
       "autonomous"
     ],
     "first_seen": "2026-11-04T18:46:10.822765",
-    "last_updated": "2026-11-29T03:23:10.449082",
+    "last_updated": "2026-11-29T19:04:50.234945",
     "raw_data": {
       "component": "",
       "program": "SBIR",
@@ -304137,7 +304137,7 @@
       "expeditionary"
     ],
     "first_seen": "2026-11-04T18:46:10.822784",
-    "last_updated": "2026-11-29T03:23:10.449099",
+    "last_updated": "2026-11-29T19:04:50.234961",
     "raw_data": {
       "component": "",
       "program": "SBIR",
@@ -304174,7 +304174,7 @@
       "autonomous"
     ],
     "first_seen": "2026-11-04T18:46:10.822798",
-    "last_updated": "2026-11-29T03:23:10.449114",
+    "last_updated": "2026-11-29T19:04:50.234979",
     "raw_data": {
       "component": "",
       "program": "SBIR",
@@ -304211,7 +304211,7 @@
       "autonomous"
     ],
     "first_seen": "2026-11-04T18:46:10.822813",
-    "last_updated": "2026-11-29T03:23:10.449124",
+    "last_updated": "2026-11-29T19:04:50.234992",
     "raw_data": {
       "component": "",
       "program": "SBIR",
@@ -304246,7 +304246,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-04T18:46:10.822827",
-    "last_updated": "2026-11-29T03:23:10.449135",
+    "last_updated": "2026-11-29T19:04:50.235003",
     "raw_data": {
       "component": "",
       "program": "SBIR",
@@ -304281,7 +304281,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-04T18:46:10.822844",
-    "last_updated": "2026-11-29T03:23:10.449150",
+    "last_updated": "2026-11-29T19:04:50.235017",
     "raw_data": {
       "component": "",
       "program": "SBIR",
@@ -304316,7 +304316,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-04T18:46:10.822860",
-    "last_updated": "2026-11-29T03:23:10.449160",
+    "last_updated": "2026-11-29T19:04:50.235028",
     "raw_data": {
       "component": "",
       "program": "SBIR",
@@ -304353,7 +304353,7 @@
       "expeditionary"
     ],
     "first_seen": "2026-11-04T18:46:10.822876",
-    "last_updated": "2026-11-29T03:23:10.449171",
+    "last_updated": "2026-11-29T19:04:50.235039",
     "raw_data": {
       "component": "",
       "program": "SBIR",
@@ -304388,7 +304388,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-04T18:46:10.822890",
-    "last_updated": "2026-11-29T03:23:10.449181",
+    "last_updated": "2026-11-29T19:04:50.235049",
     "raw_data": {
       "component": "",
       "program": "SBIR",
@@ -304425,7 +304425,7 @@
       "resilient"
     ],
     "first_seen": "2026-11-04T18:46:10.822904",
-    "last_updated": "2026-11-29T03:23:10.449191",
+    "last_updated": "2026-11-29T19:04:50.235060",
     "raw_data": {
       "component": "",
       "program": "SBIR",
@@ -304460,7 +304460,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-04T18:46:10.822918",
-    "last_updated": "2026-11-29T03:23:10.449201",
+    "last_updated": "2026-11-29T19:04:50.235071",
     "raw_data": {
       "component": "",
       "program": "SBIR",
@@ -304495,7 +304495,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-04T18:46:10.822932",
-    "last_updated": "2026-11-29T03:23:10.449212",
+    "last_updated": "2026-11-29T19:04:50.235082",
     "raw_data": {
       "component": "",
       "program": "SBIR",
@@ -304530,7 +304530,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-04T18:46:10.822946",
-    "last_updated": "2026-11-29T03:23:10.449227",
+    "last_updated": "2026-11-29T19:04:50.235097",
     "raw_data": {
       "component": "",
       "program": "STTR",
@@ -304565,7 +304565,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-04T18:46:10.823007",
-    "last_updated": "2026-11-29T03:23:10.449237",
+    "last_updated": "2026-11-29T19:04:50.235109",
     "raw_data": {
       "component": "",
       "program": "STTR",
@@ -304600,7 +304600,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-04T18:46:10.823024",
-    "last_updated": "2026-11-29T03:23:10.449247",
+    "last_updated": "2026-11-29T19:04:50.235120",
     "raw_data": {
       "component": "",
       "program": "STTR",
@@ -304635,7 +304635,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-04T18:46:10.823039",
-    "last_updated": "2026-11-29T03:23:10.449258",
+    "last_updated": "2026-11-29T19:04:50.235132",
     "raw_data": {
       "component": "",
       "program": "STTR",
@@ -304670,7 +304670,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-04T18:46:10.823111",
-    "last_updated": "2026-11-29T03:23:10.449268",
+    "last_updated": "2026-11-29T19:04:50.235143",
     "raw_data": {
       "component": "",
       "program": "SBIR",
@@ -304705,7 +304705,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-04T18:46:10.823125",
-    "last_updated": "2026-11-29T03:23:10.449279",
+    "last_updated": "2026-11-29T19:04:50.235209",
     "raw_data": {
       "component": "",
       "program": "SBIR",
@@ -304740,7 +304740,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-04T18:46:10.823138",
-    "last_updated": "2026-11-29T03:23:10.449291",
+    "last_updated": "2026-11-29T19:04:50.235223",
     "raw_data": {
       "component": "",
       "program": "SBIR",
@@ -304775,7 +304775,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-04T18:46:10.823155",
-    "last_updated": "2026-11-29T03:23:10.449322",
+    "last_updated": "2026-11-29T19:04:50.235233",
     "raw_data": {
       "component": "",
       "program": "SBIR",
@@ -304810,7 +304810,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-04T18:46:10.823168",
-    "last_updated": "2026-11-29T03:23:10.449339",
+    "last_updated": "2026-11-29T19:04:50.235245",
     "raw_data": {
       "component": "",
       "program": "SBIR",
@@ -304847,7 +304847,7 @@
       "expeditionary"
     ],
     "first_seen": "2026-11-04T18:46:10.823182",
-    "last_updated": "2026-11-29T03:23:10.449350",
+    "last_updated": "2026-11-29T19:04:50.235256",
     "raw_data": {
       "component": "",
       "program": "SBIR",
@@ -304882,7 +304882,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-04T18:46:10.823199",
-    "last_updated": "2026-11-29T03:23:10.449360",
+    "last_updated": "2026-11-29T19:04:50.235266",
     "raw_data": {
       "component": "",
       "program": "SBIR",
@@ -304919,7 +304919,7 @@
       "communications"
     ],
     "first_seen": "2026-11-04T18:46:10.823214",
-    "last_updated": "2026-11-29T03:23:10.449371",
+    "last_updated": "2026-11-29T19:04:50.235276",
     "raw_data": {
       "component": "",
       "program": "SBIR",
@@ -304954,7 +304954,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-04T18:46:10.823228",
-    "last_updated": "2026-11-29T03:23:10.449381",
+    "last_updated": "2026-11-29T19:04:50.235287",
     "raw_data": {
       "component": "",
       "program": "SBIR",
@@ -304989,7 +304989,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-04T18:46:10.823241",
-    "last_updated": "2026-11-29T03:23:10.449391",
+    "last_updated": "2026-11-29T19:04:50.235297",
     "raw_data": {
       "component": "",
       "program": "SBIR",
@@ -305026,7 +305026,7 @@
       "autonomous"
     ],
     "first_seen": "2026-11-04T18:46:10.823255",
-    "last_updated": "2026-11-29T03:23:10.449402",
+    "last_updated": "2026-11-29T19:04:50.235309",
     "raw_data": {
       "component": "",
       "program": "SBIR",
@@ -305061,7 +305061,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-04T18:46:10.823268",
-    "last_updated": "2026-11-29T03:23:10.449412",
+    "last_updated": "2026-11-29T19:04:50.235320",
     "raw_data": {
       "component": "",
       "program": "SBIR",
@@ -305098,7 +305098,7 @@
       "submarine"
     ],
     "first_seen": "2026-11-04T18:46:10.823286",
-    "last_updated": "2026-11-29T03:23:10.449425",
+    "last_updated": "2026-11-29T19:04:50.235332",
     "raw_data": {
       "component": "",
       "program": "SBIR",
@@ -305133,7 +305133,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-04T18:46:10.823303",
-    "last_updated": "2026-11-29T03:23:10.449435",
+    "last_updated": "2026-11-29T19:04:50.235342",
     "raw_data": {
       "component": "",
       "program": "SBIR",
@@ -305168,7 +305168,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-04T18:46:10.823318",
-    "last_updated": "2026-11-29T03:23:10.449446",
+    "last_updated": "2026-11-29T19:04:50.235353",
     "raw_data": {
       "component": "",
       "program": "SBIR",
@@ -305205,7 +305205,7 @@
       "expeditionary"
     ],
     "first_seen": "2026-11-04T18:46:10.823331",
-    "last_updated": "2026-11-29T03:23:10.449456",
+    "last_updated": "2026-11-29T19:04:50.235363",
     "raw_data": {
       "component": "",
       "program": "SBIR",
@@ -305240,7 +305240,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-04T18:46:10.823345",
-    "last_updated": "2026-11-29T03:23:10.449466",
+    "last_updated": "2026-11-29T19:04:50.235372",
     "raw_data": {
       "component": "",
       "program": "SBIR",
@@ -305275,7 +305275,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-04T18:46:10.823359",
-    "last_updated": "2026-11-29T03:23:10.449476",
+    "last_updated": "2026-11-29T19:04:50.235386",
     "raw_data": {
       "component": "",
       "program": "SBIR",
@@ -305310,7 +305310,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-04T18:46:10.823373",
-    "last_updated": "2026-11-29T03:23:10.449486",
+    "last_updated": "2026-11-29T19:04:50.235399",
     "raw_data": {
       "component": "",
       "program": "SBIR",
@@ -305347,7 +305347,7 @@
       "naval"
     ],
     "first_seen": "2026-11-04T18:46:10.823387",
-    "last_updated": "2026-11-29T03:23:10.449496",
+    "last_updated": "2026-11-29T19:04:50.235409",
     "raw_data": {
       "component": "",
       "program": "SBIR",
@@ -305384,7 +305384,7 @@
       "unmanned"
     ],
     "first_seen": "2026-11-04T18:46:10.823403",
-    "last_updated": "2026-11-29T03:23:10.449509",
+    "last_updated": "2026-11-29T19:04:50.235421",
     "raw_data": {
       "component": "",
       "program": "SBIR",
@@ -305419,7 +305419,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-04T18:46:10.823419",
-    "last_updated": "2026-11-29T03:23:10.449522",
+    "last_updated": "2026-11-29T19:04:50.235431",
     "raw_data": {
       "component": "",
       "program": "SBIR",
@@ -305454,7 +305454,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-04T18:46:10.823433",
-    "last_updated": "2026-11-29T03:23:10.449536",
+    "last_updated": "2026-11-29T19:04:50.235462",
     "raw_data": {
       "component": "",
       "program": "SBIR",
@@ -305489,7 +305489,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-04T18:46:10.823450",
-    "last_updated": "2026-11-29T03:23:10.449547",
+    "last_updated": "2026-11-29T19:04:50.235473",
     "raw_data": {
       "component": "",
       "program": "SBIR",
@@ -305526,7 +305526,7 @@
       "sensor"
     ],
     "first_seen": "2026-11-04T18:46:10.823464",
-    "last_updated": "2026-11-29T03:23:10.449557",
+    "last_updated": "2026-11-29T19:04:50.235483",
     "raw_data": {
       "component": "",
       "program": "STTR",
@@ -305561,7 +305561,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-04T18:46:10.823478",
-    "last_updated": "2026-11-29T03:23:10.449569",
+    "last_updated": "2026-11-29T19:04:50.235495",
     "raw_data": {
       "component": "",
       "program": "STTR",
@@ -305596,7 +305596,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-04T18:46:10.823492",
-    "last_updated": "2026-11-29T03:23:10.449579",
+    "last_updated": "2026-11-29T19:04:50.235506",
     "raw_data": {
       "component": "",
       "program": "STTR",
@@ -305633,7 +305633,7 @@
       "undersea"
     ],
     "first_seen": "2026-11-04T18:46:10.823506",
-    "last_updated": "2026-11-29T03:23:10.449591",
+    "last_updated": "2026-11-29T19:04:50.235518",
     "raw_data": {
       "component": "",
       "program": "STTR",
@@ -305670,7 +305670,7 @@
       "autonomous"
     ],
     "first_seen": "2026-11-04T18:46:10.823519",
-    "last_updated": "2026-11-29T03:23:10.449601",
+    "last_updated": "2026-11-29T19:04:50.235528",
     "raw_data": {
       "component": "",
       "program": "STTR",
@@ -305707,7 +305707,7 @@
       "unmanned"
     ],
     "first_seen": "2026-11-04T18:46:10.823536",
-    "last_updated": "2026-11-29T03:23:10.449611",
+    "last_updated": "2026-11-29T19:04:50.235538",
     "raw_data": {
       "component": "",
       "program": "STTR",
@@ -305742,7 +305742,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-04T18:46:10.823554",
-    "last_updated": "2026-11-29T03:23:10.449622",
+    "last_updated": "2026-11-29T19:04:50.235549",
     "raw_data": {
       "component": "",
       "program": "STTR",
@@ -305777,7 +305777,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-04T18:46:10.823569",
-    "last_updated": "2026-11-29T03:23:10.449633",
+    "last_updated": "2026-11-29T19:04:50.235560",
     "raw_data": {
       "component": "",
       "program": "STTR",
@@ -305812,7 +305812,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-04T18:46:10.823584",
-    "last_updated": "2026-11-29T03:23:10.449642",
+    "last_updated": "2026-11-29T19:04:50.235571",
     "raw_data": {
       "component": "",
       "program": "STTR",
@@ -305847,7 +305847,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-04T18:46:10.823598",
-    "last_updated": "2026-11-29T03:23:10.449653",
+    "last_updated": "2026-11-29T19:04:50.235581",
     "raw_data": {
       "component": "",
       "program": "STTR",
@@ -305882,7 +305882,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-04T18:46:10.823613",
-    "last_updated": "2026-11-29T03:23:10.449665",
+    "last_updated": "2026-11-29T19:04:50.235594",
     "raw_data": {
       "component": "",
       "program": "STTR",
@@ -305917,7 +305917,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-04T18:46:10.823627",
-    "last_updated": "2026-11-29T03:23:10.449675",
+    "last_updated": "2026-11-29T19:04:50.235607",
     "raw_data": {
       "component": "",
       "program": "STTR",
@@ -305954,7 +305954,7 @@
       "naval"
     ],
     "first_seen": "2026-11-04T18:46:10.823641",
-    "last_updated": "2026-11-29T03:23:10.449685",
+    "last_updated": "2026-11-29T19:04:50.235619",
     "raw_data": {
       "component": "",
       "program": "STTR",
@@ -305989,7 +305989,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-04T18:46:10.823657",
-    "last_updated": "2026-11-29T03:23:10.449695",
+    "last_updated": "2026-11-29T19:04:50.235630",
     "raw_data": {
       "component": "",
       "program": "STTR",
@@ -306024,7 +306024,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-04T18:46:10.823673",
-    "last_updated": "2026-11-29T03:23:10.449706",
+    "last_updated": "2026-11-29T19:04:50.235640",
     "raw_data": {
       "component": "",
       "program": "STTR",
@@ -306059,7 +306059,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-05T02:57:42.580835",
-    "last_updated": "2026-11-29T03:23:27.502194",
+    "last_updated": "2026-11-29T19:05:08.989156",
     "raw_data": {
       "source": "darpa_opportunities_page",
       "card_lines": [
@@ -306111,7 +306111,7 @@
       "autonomous"
     ],
     "first_seen": "2026-11-05T02:57:42.580892",
-    "last_updated": "2026-11-29T03:23:27.502295",
+    "last_updated": "2026-11-29T19:05:08.989273",
     "raw_data": {
       "source": "darpa_opportunities_page",
       "card_lines": [
@@ -306163,7 +306163,7 @@
       "sensor"
     ],
     "first_seen": "2026-11-05T02:57:42.580950",
-    "last_updated": "2026-11-29T03:23:27.502408",
+    "last_updated": "2026-11-29T19:05:08.989366",
     "raw_data": {
       "source": "darpa_opportunities_page",
       "card_lines": [
@@ -306213,7 +306213,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-04T18:46:10.823768",
-    "last_updated": "2026-11-29T03:23:10.449751",
+    "last_updated": "2026-11-29T19:04:50.235684",
     "raw_data": {
       "component": "",
       "program": "SBIR",
@@ -306248,7 +306248,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-04T18:46:10.823785",
-    "last_updated": "2026-11-29T03:23:10.449764",
+    "last_updated": "2026-11-29T19:04:50.235696",
     "raw_data": {
       "component": "",
       "program": "SBIR",
@@ -306285,7 +306285,7 @@
       "sensor"
     ],
     "first_seen": "2026-11-04T18:46:10.823799",
-    "last_updated": "2026-11-29T03:23:10.449775",
+    "last_updated": "2026-11-29T19:04:50.235706",
     "raw_data": {
       "component": "",
       "program": "SBIR",
@@ -306320,7 +306320,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-04T18:46:10.823814",
-    "last_updated": "2026-11-29T03:23:10.449785",
+    "last_updated": "2026-11-29T19:04:50.235716",
     "raw_data": {
       "component": "",
       "program": "SBIR",
@@ -306355,7 +306355,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-04T18:46:10.825860",
-    "last_updated": "2026-11-29T03:23:10.449795",
+    "last_updated": "2026-11-29T19:04:50.235726",
     "raw_data": {
       "component": "",
       "program": "SBIR",
@@ -306390,7 +306390,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-04T18:46:10.825889",
-    "last_updated": "2026-11-29T03:23:10.449805",
+    "last_updated": "2026-11-29T19:04:50.235737",
     "raw_data": {
       "component": "",
       "program": "SBIR",
@@ -306425,7 +306425,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-04T18:46:10.825907",
-    "last_updated": "2026-11-29T03:23:10.449817",
+    "last_updated": "2026-11-29T19:04:50.235746",
     "raw_data": {
       "component": "",
       "program": "STTR",
@@ -306460,7 +306460,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-04T18:46:10.825923",
-    "last_updated": "2026-11-29T03:23:10.449829",
+    "last_updated": "2026-11-29T19:04:50.235756",
     "raw_data": {
       "component": "",
       "program": "STTR",
@@ -306495,7 +306495,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-04T18:46:10.825937",
-    "last_updated": "2026-11-29T03:23:10.449839",
+    "last_updated": "2026-11-29T19:04:50.235766",
     "raw_data": {
       "component": "",
       "program": "STTR",
@@ -306530,7 +306530,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-04T18:46:10.825951",
-    "last_updated": "2026-11-29T03:23:10.449853",
+    "last_updated": "2026-11-29T19:04:50.235777",
     "raw_data": {
       "component": "",
       "program": "SBIR",
@@ -306565,7 +306565,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-04T18:46:10.825971",
-    "last_updated": "2026-11-29T03:23:10.449865",
+    "last_updated": "2026-11-29T19:04:50.235787",
     "raw_data": {
       "component": "",
       "program": "SBIR",
@@ -306602,7 +306602,7 @@
       "communications"
     ],
     "first_seen": "2026-11-04T18:46:10.825987",
-    "last_updated": "2026-11-29T03:23:10.449876",
+    "last_updated": "2026-11-29T19:04:50.235799",
     "raw_data": {
       "component": "",
       "program": "SBIR",
@@ -306637,7 +306637,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-04T18:46:10.826001",
-    "last_updated": "2026-11-29T03:23:10.449888",
+    "last_updated": "2026-11-29T19:04:50.235812",
     "raw_data": {
       "component": "",
       "program": "SBIR",
@@ -306672,7 +306672,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-04T18:46:10.826015",
-    "last_updated": "2026-11-29T03:23:10.449899",
+    "last_updated": "2026-11-29T19:04:50.235823",
     "raw_data": {
       "component": "",
       "program": "SBIR",
@@ -306707,7 +306707,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-04T18:46:11.210827",
-    "last_updated": "2026-11-29T03:23:10.449909",
+    "last_updated": "2026-11-29T19:04:50.235839",
     "raw_data": {
       "component": "",
       "program": "SBIR",
@@ -306742,7 +306742,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-04T18:46:11.210860",
-    "last_updated": "2026-11-29T03:23:10.449924",
+    "last_updated": "2026-11-29T19:04:50.235849",
     "raw_data": {
       "component": "",
       "program": "SBIR",
@@ -306812,7 +306812,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-04T18:46:11.210897",
-    "last_updated": "2026-11-29T03:23:10.449936",
+    "last_updated": "2026-11-29T19:04:50.235860",
     "raw_data": {
       "component": "",
       "program": "SBIR",
@@ -306847,7 +306847,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-04T18:46:11.210927",
-    "last_updated": "2026-11-29T03:23:10.449947",
+    "last_updated": "2026-11-29T19:04:50.235870",
     "raw_data": {
       "component": "",
       "program": "SBIR",
@@ -306882,7 +306882,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-04T18:46:11.210974",
-    "last_updated": "2026-11-29T03:23:10.449957",
+    "last_updated": "2026-11-29T19:04:50.235880",
     "raw_data": {
       "component": "",
       "program": "SBIR",
@@ -306919,7 +306919,7 @@
       "resilient"
     ],
     "first_seen": "2026-11-04T18:46:11.210988",
-    "last_updated": "2026-11-29T03:23:10.449983",
+    "last_updated": "2026-11-29T19:04:50.235891",
     "raw_data": {
       "component": "",
       "program": "SBIR",
@@ -306956,7 +306956,7 @@
       "extreme environment"
     ],
     "first_seen": "2026-11-04T18:46:11.211004",
-    "last_updated": "2026-11-29T03:23:10.449996",
+    "last_updated": "2026-11-29T19:04:50.235901",
     "raw_data": {
       "component": "",
       "program": "SBIR",
@@ -306991,7 +306991,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-04T18:46:11.211019",
-    "last_updated": "2026-11-29T03:23:10.450007",
+    "last_updated": "2026-11-29T19:04:50.235911",
     "raw_data": {
       "component": "",
       "program": "STTR",
@@ -307235,7 +307235,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-05T02:56:38.197930",
-    "last_updated": "2026-11-29T03:22:31.335961",
+    "last_updated": "2026-11-29T19:04:11.067649",
     "raw_data": {
       "id": "364213",
       "number": "DOW2027APEXACCELERATORCLOSED",
@@ -307734,7 +307734,7 @@
     "arctic_relevance_reasoning": "Excluded: Non-defense opportunity (social services, education, wildlife, etc.)",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-05T18:45:28.843227",
-    "last_updated": "2026-11-29T03:22:32.833773",
+    "last_updated": "2026-11-29T19:04:12.562760",
     "raw_data": {
       "id": "361994",
       "number": "PIH-2600-DC-0005",
@@ -307775,7 +307775,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-05T18:45:28.843356",
-    "last_updated": "2026-11-29T03:22:32.833939",
+    "last_updated": "2026-11-29T19:04:12.562924",
     "raw_data": {
       "id": "364215",
       "number": "USDA-APHIS-10025-VSSP0000-27-0002",
@@ -307816,7 +307816,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-05T18:45:35.424536",
-    "last_updated": "2026-11-29T03:22:38.843577",
+    "last_updated": "2026-11-29T19:04:18.603687",
     "raw_data": {
       "id": "364223",
       "number": "PAR-27-017",
@@ -308226,7 +308226,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-05T18:46:27.910439",
-    "last_updated": "2026-11-29T03:23:27.502494",
+    "last_updated": "2026-11-29T19:05:08.989464",
     "raw_data": {
       "source": "darpa_opportunities_page",
       "card_lines": [
@@ -308453,7 +308453,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-06T02:56:21.912652",
-    "last_updated": "2026-11-29T03:22:30.322903",
+    "last_updated": "2026-11-29T19:04:10.063842",
     "raw_data": {
       "id": "364231",
       "number": "G27AS00064",
@@ -308494,7 +308494,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-06T02:56:23.920104",
-    "last_updated": "2026-11-29T03:22:31.821440",
+    "last_updated": "2026-11-29T19:04:11.562925",
     "raw_data": {
       "id": "364227",
       "number": "G27AS00055",
@@ -308535,7 +308535,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-06T02:56:24.419637",
-    "last_updated": "2026-11-29T03:22:32.833564",
+    "last_updated": "2026-11-29T19:04:12.562550",
     "raw_data": {
       "id": "364228",
       "number": "G27AS00054",
@@ -308576,7 +308576,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-06T02:56:24.419697",
-    "last_updated": "2026-11-29T03:22:32.833647",
+    "last_updated": "2026-11-29T19:04:12.562636",
     "raw_data": {
       "id": "364229",
       "number": "G27AS00047",
@@ -308617,7 +308617,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-06T02:56:25.945622",
-    "last_updated": "2026-11-29T03:22:34.339675",
+    "last_updated": "2026-11-29T19:04:14.071186",
     "raw_data": {
       "id": "364235",
       "number": "G27AS00057",
@@ -308658,7 +308658,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-06T02:56:32.447132",
-    "last_updated": "2026-11-29T03:22:40.849782",
+    "last_updated": "2026-11-29T19:04:20.589769",
     "raw_data": {
       "id": "364239",
       "number": "G27AS00066",
@@ -309068,7 +309068,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-06T02:57:21.207333",
-    "last_updated": "2026-11-29T03:23:27.502586",
+    "last_updated": "2026-11-29T19:05:08.989558",
     "raw_data": {
       "source": "darpa_opportunities_page",
       "card_lines": [
@@ -309295,7 +309295,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-06T17:52:03.235102",
-    "last_updated": "2026-11-29T03:22:31.820846",
+    "last_updated": "2026-11-29T19:04:11.562328",
     "raw_data": {
       "id": "364240",
       "number": "DFOP0019913",
@@ -309884,7 +309884,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-07T02:26:18.600909",
-    "last_updated": "2026-11-29T03:22:30.841570",
+    "last_updated": "2026-11-29T19:04:10.574379",
     "raw_data": {
       "id": "364243",
       "number": "27-500",
@@ -312402,7 +312402,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-09T21:21:08.353014",
-    "last_updated": "2026-11-29T03:22:29.613144",
+    "last_updated": "2026-11-29T19:04:09.396340",
     "raw_data": {
       "id": "364244",
       "number": "DHS-27-061-COE-SUPP",
@@ -312752,7 +312752,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-09T21:22:07.058344",
-    "last_updated": "2026-11-29T03:23:27.502671",
+    "last_updated": "2026-11-29T19:05:08.989643",
     "raw_data": {
       "source": "darpa_opportunities_page",
       "card_lines": [
@@ -315927,7 +315927,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-13T03:00:24.877858",
-    "last_updated": "2026-11-29T03:22:32.335245",
+    "last_updated": "2026-11-29T19:04:12.074428",
     "raw_data": {
       "id": "364263",
       "number": "FHWA-GADC-27-001",
@@ -316456,7 +316456,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-13T18:27:25.489131",
-    "last_updated": "2026-11-29T03:22:32.334746",
+    "last_updated": "2026-11-29T19:04:12.073924",
     "raw_data": {
       "id": "364265",
       "number": "G27AS00148",
@@ -316497,7 +316497,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-13T18:27:33.030298",
-    "last_updated": "2026-11-29T03:22:39.345759",
+    "last_updated": "2026-11-29T19:04:19.081327",
     "raw_data": {
       "id": "364003",
       "number": "UST-SIPPRA-2027-003",
@@ -316538,7 +316538,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-13T18:27:33.030936",
-    "last_updated": "2026-11-29T03:22:39.863020",
+    "last_updated": "2026-11-29T19:04:19.584530",
     "raw_data": {
       "id": "359152",
       "number": "RFA-AR-28-001",
@@ -317524,7 +317524,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-14T16:54:35.103929",
-    "last_updated": "2026-11-29T03:22:39.863106",
+    "last_updated": "2026-11-29T19:04:19.584617",
     "raw_data": {
       "id": "360653",
       "number": "RFA-OD-27-003",
@@ -319472,7 +319472,7 @@
     "arctic_relevance_reasoning": "Excluded: Non-defense opportunity (social services, education, wildlife, etc.)",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-16T20:53:07.301863",
-    "last_updated": "2026-11-29T03:22:32.833351",
+    "last_updated": "2026-11-29T19:04:12.562284",
     "raw_data": {
       "id": "364271",
       "number": "USDA-NIFA-OP-012541",
@@ -320001,7 +320001,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-17T04:50:58.051458",
-    "last_updated": "2026-11-29T03:22:39.863149",
+    "last_updated": "2026-11-29T19:04:19.584665",
     "raw_data": {
       "id": "359161",
       "number": "RFA-NS-27-007",
@@ -320364,7 +320364,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-17T04:51:46.425192",
-    "last_updated": "2026-11-29T03:23:27.502837",
+    "last_updated": "2026-11-29T19:05:08.989807",
     "raw_data": {
       "source": "darpa_opportunities_page",
       "card_lines": [
@@ -320591,7 +320591,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-17T19:41:27.406666",
-    "last_updated": "2026-11-29T03:22:32.833069",
+    "last_updated": "2026-11-29T19:04:12.562032",
     "raw_data": {
       "id": "364277",
       "number": "FHWA-CRPP-27-001",
@@ -321090,7 +321090,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-18T03:56:06.340327",
-    "last_updated": "2026-11-29T03:22:29.613234",
+    "last_updated": "2026-11-29T19:04:09.396428",
     "raw_data": {
       "id": "364278",
       "number": "G27AS00170",
@@ -321619,7 +321619,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-18T19:17:41.808640",
-    "last_updated": "2026-11-29T03:22:39.863237",
+    "last_updated": "2026-11-29T19:04:19.584753",
     "raw_data": {
       "id": "361438",
       "number": "PAR-28-014",
@@ -321970,7 +321970,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-18T19:18:30.691072",
-    "last_updated": "2026-11-29T03:23:27.502916",
+    "last_updated": "2026-11-29T19:05:08.989892",
     "raw_data": {
       "source": "darpa_opportunities_page",
       "card_lines": [
@@ -322197,7 +322197,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-19T03:54:19.502401",
-    "last_updated": "2026-11-29T03:22:32.833730",
+    "last_updated": "2026-11-29T19:04:12.562719",
     "raw_data": {
       "id": "364288",
       "number": "G27AS00063",
@@ -322726,7 +322726,7 @@
     "arctic_relevance_reasoning": "Excluded: Non-defense opportunity (social services, education, wildlife, etc.)",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-19T19:25:52.473092",
-    "last_updated": "2026-11-29T03:22:32.833899",
+    "last_updated": "2026-11-29T19:04:12.562884",
     "raw_data": {
       "id": "364290",
       "number": "EPA-OA-OASES-26-09",
@@ -322767,7 +322767,7 @@
     "arctic_relevance_reasoning": "Excluded: Non-defense opportunity (social services, education, wildlife, etc.)",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-19T19:25:59.484516",
-    "last_updated": "2026-11-29T03:22:39.863195",
+    "last_updated": "2026-11-29T19:04:19.584711",
     "raw_data": {
       "id": "364291",
       "number": "EPA-OA-OASES-26-10",
@@ -323087,7 +323087,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-19T19:26:48.570101",
-    "last_updated": "2026-11-29T03:23:27.503000",
+    "last_updated": "2026-11-29T19:05:08.989981",
     "raw_data": {
       "source": "darpa_opportunities_page",
       "card_lines": [
@@ -323802,7 +323802,7 @@
     "arctic_relevance_reasoning": "Excluded: Non-defense opportunity (social services, education, wildlife, etc.)",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-20T19:00:32.752246",
-    "last_updated": "2026-11-29T03:22:30.842024",
+    "last_updated": "2026-11-29T19:04:10.574848",
     "raw_data": {
       "id": "364206",
       "number": "EDA-B2S-2027",
@@ -323843,7 +323843,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-20T19:00:41.751723",
-    "last_updated": "2026-11-29T03:22:39.863279",
+    "last_updated": "2026-11-29T19:04:19.584795",
     "raw_data": {
       "id": "360655",
       "number": "RFA-OD-27-005",
@@ -324352,7 +324352,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-21T03:37:14.762760",
-    "last_updated": "2026-11-29T03:22:39.345384",
+    "last_updated": "2026-11-29T19:04:19.080979",
     "raw_data": {
       "id": "364298",
       "number": "27CS30",
@@ -324851,7 +324851,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-21T17:55:40.050935",
-    "last_updated": "2026-11-29T03:22:39.863339",
+    "last_updated": "2026-11-29T19:04:19.584838",
     "raw_data": {
       "id": "361380",
       "number": "RFA-EB-28-004",
@@ -326820,7 +326820,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-23T22:30:06.245988",
-    "last_updated": "2026-11-29T03:22:39.345711",
+    "last_updated": "2026-11-29T19:04:19.081283",
     "raw_data": {
       "id": "364301",
       "number": "USDA-FAS-10627-0700-25-26-P",
@@ -327170,7 +327170,7 @@
     "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-23T22:30:58.085338",
-    "last_updated": "2026-11-29T03:23:27.503079",
+    "last_updated": "2026-11-29T19:05:08.990060",
     "raw_data": {
       "source": "darpa_opportunities_page",
       "card_lines": [
@@ -327887,7 +327887,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-24T21:02:09.699448",
-    "last_updated": "2026-11-29T03:22:38.343914",
+    "last_updated": "2026-11-29T19:04:18.087583",
     "raw_data": {
       "id": "364305",
       "number": "G27AS00041",
@@ -328844,7 +328844,7 @@
     "arctic_relevance_reasoning": "Not relevant to arctic defense",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-25T20:25:14.034208",
-    "last_updated": "2026-11-29T03:22:31.336196",
+    "last_updated": "2026-11-29T19:04:11.067884",
     "raw_data": {
       "id": "364307",
       "number": "DOS-MANAMA-PD-2027-001",
@@ -328886,7 +328886,7 @@
     "arctic_relevance_reasoning": "Excluded: Non-defense opportunity (social services, education, wildlife, etc.)",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-25T20:25:23.077394",
-    "last_updated": "2026-11-29T03:22:40.351719",
+    "last_updated": "2026-11-29T19:04:20.102587",
     "raw_data": {
       "id": "364312",
       "number": "HHS-2027-ACF-OHS-CI-0025",
@@ -328927,7 +328927,7 @@
     "arctic_relevance_reasoning": "Excluded: Non-defense opportunity (social services, education, wildlife, etc.)",
     "arctic_keywords_found": [],
     "first_seen": "2026-11-25T20:25:23.077435",
-    "last_updated": "2026-11-29T03:22:40.351758",
+    "last_updated": "2026-11-29T19:04:20.102626",
     "raw_data": {
       "id": "364313",
       "number": "HHS-2027-ACF-OHS-CI-0204",
@@ -331968,6 +331968,404 @@
     "arctic_keywords_found": [],
     "first_seen": "2026-11-29T03:24:23.678258",
     "last_updated": "2026-11-29T03:24:23.678260",
+    "raw_data": {
+      "scraped_from": "https://spacewerx.us/get-funded/"
+    }
+  },
+  {
+    "id": "2f24310c-c12a-4781-8d53-56f0ab054107",
+    "source": "erdcwerx",
+    "source_id": "erdcwerx_0_3108",
+    "source_url": "https://www.erdcwerx.org/temporary-shelter-evaluation/",
+    "title": "Temporary Shelter Evaluation at Fort Leonard Wood",
+    "description": "ERDC invites temporary pop-up shelter solutions\u202ffor evaluation and potential use in military operations.",
+    "opportunity_type": "Other",
+    "status": "Open",
+    "solicitation_number": null,
+    "agency": "U.S. Army Corps of Engineers",
+    "sub_agency": "ERDC",
+    "office": "ERDC",
+    "posted_date": null,
+    "close_date": null,
+    "response_deadline": null,
+    "naics_codes": [],
+    "set_aside": null,
+    "award_floor": null,
+    "award_ceiling": null,
+    "arctic_relevance_score": 0.1,
+    "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
+    "arctic_keywords_found": [],
+    "first_seen": "2026-11-29T19:04:48.867410",
+    "last_updated": "2026-11-29T19:04:48.867414",
+    "raw_data": {
+      "deadline_text": "Continuously OpenERDC invites temporary pop-up shelter solutions\u202ffor evaluation and potential use in military operations.",
+      "scraped_from": "https://www.erdcwerx.org/category/event-tech-challenges/current/"
+    }
+  },
+  {
+    "id": "63ec0044-0f61-4e60-87dc-cea2507c08d6",
+    "source": "erdcwerx",
+    "source_id": "erdcwerx_1_2311",
+    "source_url": "https://www.erdcwerx.org/information-technology-laboratory-cso/",
+    "title": "Information Technology Laboratory CSO",
+    "description": "ERDC invites commercial solutions in support of integrated digital transformation, advanced computing, secure and resilient systems, and data-driven decision-making to address complex defense and civil works challenges.",
+    "opportunity_type": "CSO",
+    "status": "Open",
+    "solicitation_number": null,
+    "agency": "U.S. Army Corps of Engineers",
+    "sub_agency": "ERDC",
+    "office": "ERDC",
+    "posted_date": null,
+    "close_date": "2027-10-30T00:00:00",
+    "response_deadline": "2027-10-30T00:00:00",
+    "naics_codes": [],
+    "set_aside": null,
+    "award_floor": null,
+    "award_ceiling": null,
+    "arctic_relevance_score": 0.35,
+    "arctic_relevance_reasoning": "Defense technology relevant to arctic operations: resilient",
+    "arctic_keywords_found": [
+      "resilient"
+    ],
+    "first_seen": "2026-11-29T19:04:48.884231",
+    "last_updated": "2026-11-29T19:04:48.884234",
+    "raw_data": {
+      "deadline_text": "October 30, 2027ERDC invites commercial solutions in support of integrated digital transformation, advanced computing, secure and resilient systems, and data-driven decision-making to address complex defense and civil works challenges.",
+      "scraped_from": "https://www.erdcwerx.org/category/event-tech-challenges/current/"
+    }
+  },
+  {
+    "id": "cadc2340-4ef9-4004-883b-f158e35638d1",
+    "source": "erdcwerx",
+    "source_id": "erdcwerx_2_6209",
+    "source_url": "https://www.erdcwerx.org/broad-other-transaction-authority-announcement/",
+    "title": "Broad Other Transaction Authority Announcement",
+    "description": "ERDC engages in research that addresses some of the world\u2019s toughest challenges in Military Engineering and Engineered Resilient Systems. As a result, ERDC is requesting white papers in response to this Broad Other Transaction Authority Announcement.",
+    "opportunity_type": "OTA",
+    "status": "Open",
+    "solicitation_number": null,
+    "agency": "U.S. Army Corps of Engineers",
+    "sub_agency": "ERDC",
+    "office": "ERDC",
+    "posted_date": null,
+    "close_date": null,
+    "response_deadline": null,
+    "naics_codes": [],
+    "set_aside": null,
+    "award_floor": null,
+    "award_ceiling": null,
+    "arctic_relevance_score": 0.35,
+    "arctic_relevance_reasoning": "Defense technology relevant to arctic operations: resilient",
+    "arctic_keywords_found": [
+      "resilient"
+    ],
+    "first_seen": "2026-11-29T19:04:48.900397",
+    "last_updated": "2026-11-29T19:04:48.900401",
+    "raw_data": {
+      "deadline_text": "Continuously OpenERDC engages in research that addresses some of the world\u2019s toughest challenges in Military Engineering and Engineered Resilient Systems. As a result, ERDC is requesting white papers in response to this Broad Other Transaction Authority Announcement.",
+      "scraped_from": "https://www.erdcwerx.org/category/event-tech-challenges/current/"
+    }
+  },
+  {
+    "id": "f55ba9e4-4e3c-4a22-b462-de1c5d8ac36b",
+    "source": "erdcwerx",
+    "source_id": "erdcwerx_3_2575",
+    "source_url": "https://www.erdcwerx.org/civil-works-cso/",
+    "title": "Civil Works CSO",
+    "description": "ERDC seeks to obtain innovative solutions that progress R&D efforts or advance civil works science and engineering capabilities.",
+    "opportunity_type": "CSO",
+    "status": "Open",
+    "solicitation_number": null,
+    "agency": "U.S. Army Corps of Engineers",
+    "sub_agency": "Civil Works",
+    "office": "ERDC",
+    "posted_date": null,
+    "close_date": "2026-12-31T00:00:00",
+    "response_deadline": "2026-12-31T00:00:00",
+    "naics_codes": [],
+    "set_aside": null,
+    "award_floor": null,
+    "award_ceiling": null,
+    "arctic_relevance_score": 0.1,
+    "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
+    "arctic_keywords_found": [],
+    "first_seen": "2026-11-29T19:04:48.932488",
+    "last_updated": "2026-11-29T19:04:48.932492",
+    "raw_data": {
+      "deadline_text": "Open through December 31, 2026ERDC seeks to obtain innovative solutions that progress R&D efforts or advance civil works science and engineering capabilities.",
+      "scraped_from": "https://www.erdcwerx.org/category/event-tech-challenges/current/"
+    }
+  },
+  {
+    "id": "30558da3-8601-442b-b4b9-ace9f3db5225",
+    "source": "erdcwerx",
+    "source_id": "erdcwerx_4_5712",
+    "source_url": "https://www.erdcwerx.org/cold-regions-research-and-engineering-laboratory-cso/",
+    "title": "Cold Regions Research and Engineering Laboratory CSO",
+    "description": "ERDC invites commercial solutions or potential new capabilities in support of challenges facing Warfighters and the nation in cold and complex regions.",
+    "opportunity_type": "CSO",
+    "status": "Open",
+    "solicitation_number": null,
+    "agency": "U.S. Army Corps of Engineers",
+    "sub_agency": "CRREL (Cold Regions Research and Engineering Laboratory)",
+    "office": "ERDC",
+    "posted_date": null,
+    "close_date": "2026-12-31T00:00:00",
+    "response_deadline": "2026-12-31T00:00:00",
+    "naics_codes": [],
+    "set_aside": null,
+    "award_floor": null,
+    "award_ceiling": null,
+    "arctic_relevance_score": 0.9,
+    "arctic_relevance_reasoning": "High arctic defense relevance: crrel, cold regions research",
+    "arctic_keywords_found": [
+      "crrel",
+      "cold regions research"
+    ],
+    "first_seen": "2026-11-29T19:04:48.949139",
+    "last_updated": "2026-11-29T19:04:48.949143",
+    "raw_data": {
+      "deadline_text": "Open through December 31, 2026ERDC invites commercial solutions or potential new capabilities in support of challenges facing Warfighters and the nation in cold and complex regions.",
+      "scraped_from": "https://www.erdcwerx.org/category/event-tech-challenges/current/"
+    }
+  },
+  {
+    "id": "79a36007-5a1a-4284-9e18-3e86a28c4946",
+    "source": "erdcwerx",
+    "source_id": "erdcwerx_5_5093",
+    "source_url": "https://www.erdcwerx.org/u-s-army-engineer-research-and-development-center-broad-agency-announcement/",
+    "title": "U.S. Army Engineer Research and Development Center Broad Agency Announcement",
+    "description": "ERDC's Broad Agency Announcement invites concepts in various research and development topic areas for potential collaboration.",
+    "opportunity_type": "BAA",
+    "status": "Open",
+    "solicitation_number": null,
+    "agency": "U.S. Army Corps of Engineers",
+    "sub_agency": "ERDC",
+    "office": "ERDC",
+    "posted_date": null,
+    "close_date": null,
+    "response_deadline": null,
+    "naics_codes": [],
+    "set_aside": null,
+    "award_floor": null,
+    "award_ceiling": null,
+    "arctic_relevance_score": 0.1,
+    "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
+    "arctic_keywords_found": [],
+    "first_seen": "2026-11-29T19:04:48.963726",
+    "last_updated": "2026-11-29T19:04:48.963731",
+    "raw_data": {
+      "deadline_text": "Continuously OpenERDC's Broad Agency Announcement invites concepts in various research and development topic areas for potential collaboration.",
+      "scraped_from": "https://www.erdcwerx.org/category/event-tech-challenges/current/"
+    }
+  },
+  {
+    "id": "582620d2-c735-41f1-9646-2a38b909f7a6",
+    "source": "diu",
+    "source_id": "diu_81285",
+    "source_url": "https://www.diu.mil/work-with-us/open-solicitations",
+    "title": "2 Open Pathways",
+    "description": "",
+    "opportunity_type": "CSO",
+    "status": "Open",
+    "solicitation_number": null,
+    "agency": "Department of Defense",
+    "sub_agency": "Defense Innovation Unit",
+    "office": null,
+    "posted_date": null,
+    "close_date": null,
+    "response_deadline": null,
+    "naics_codes": [],
+    "set_aside": null,
+    "award_floor": null,
+    "award_ceiling": null,
+    "arctic_relevance_score": 0.1,
+    "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
+    "arctic_keywords_found": [],
+    "first_seen": "2026-11-29T19:05:00.819334",
+    "last_updated": "2026-11-29T19:05:00.822900",
+    "raw_data": {
+      "extracted_from_links": true,
+      "also_found_on": []
+    }
+  },
+  {
+    "id": "5965c775-60e5-4213-8403-9444e70095b0",
+    "source": "diu",
+    "source_id": "diu_24741",
+    "source_url": "https://www.diu.mil/work-with-us/submit-solution/PROJ00721",
+    "title": "Autonomous Warfare Suitable Warfighting Adaptive Payloads (SWAP)-USV Sprint 2 Closing: 2026-11-30 23:59:59 US/Eastern Time \u2197 02",
+    "description": "",
+    "opportunity_type": "CSO",
+    "status": "Open",
+    "solicitation_number": null,
+    "agency": "Department of Defense",
+    "sub_agency": "Defense Innovation Unit",
+    "office": null,
+    "posted_date": null,
+    "close_date": null,
+    "response_deadline": null,
+    "naics_codes": [],
+    "set_aside": null,
+    "award_floor": null,
+    "award_ceiling": null,
+    "arctic_relevance_score": 0.2,
+    "arctic_relevance_reasoning": "Defense technology potentially applicable to arctic: autonomous",
+    "arctic_keywords_found": [
+      "autonomous"
+    ],
+    "first_seen": "2026-11-29T19:05:00.829507",
+    "last_updated": "2026-11-29T19:05:00.829510",
+    "raw_data": {
+      "extracted_from_links": true
+    }
+  },
+  {
+    "id": "aac510fd-4b42-44ca-bf17-398157a7e8ea",
+    "source": "diu",
+    "source_id": "diu_36240",
+    "source_url": "https://s3.us-gov-west-1.amazonaws.com/publicdocs.diu.mil/DIU_CSO_HQ0845-20-S-C001.pdf",
+    "title": "DIU CSO Guidance",
+    "description": "",
+    "opportunity_type": "CSO",
+    "status": "Open",
+    "solicitation_number": null,
+    "agency": "Department of Defense",
+    "sub_agency": "Defense Innovation Unit",
+    "office": null,
+    "posted_date": null,
+    "close_date": null,
+    "response_deadline": null,
+    "naics_codes": [],
+    "set_aside": null,
+    "award_floor": null,
+    "award_ceiling": null,
+    "arctic_relevance_score": 0.1,
+    "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
+    "arctic_keywords_found": [],
+    "first_seen": "2026-11-29T19:05:00.847211",
+    "last_updated": "2026-11-29T19:05:00.847215",
+    "raw_data": {
+      "extracted_from_links": true
+    }
+  },
+  {
+    "id": "0a5e9ce3-ce24-41a0-a5b0-a7587ca60358",
+    "source": "darpa",
+    "source_id": "darpa_rss_60235",
+    "source_url": "https://www.darpa.mil/work-with-us/opportunities",
+    "title": "RFI: Photonic Computing in Transit",
+    "description": "<p>Aims to further develop surface electromyography sensors, piezoelectric micromachined ultrasonic transducers (PMUTs), or other non-invasive sensor modalities as a user interface for warfighter multi-system operations1-6. | <a href=\"https://www.darpa.mil/research/programs/human-universal-remote\" target=\"_blank\">See Topic</a></p>",
+    "opportunity_type": "RFI",
+    "status": "Open",
+    "solicitation_number": null,
+    "agency": "Department of Defense",
+    "sub_agency": "DARPA",
+    "office": "DARPA",
+    "posted_date": "2026-11-23T13:33:12",
+    "close_date": null,
+    "response_deadline": null,
+    "naics_codes": [],
+    "set_aside": null,
+    "award_floor": null,
+    "award_ceiling": null,
+    "arctic_relevance_score": 0.2,
+    "arctic_relevance_reasoning": "Defense technology potentially applicable to arctic: sensor",
+    "arctic_keywords_found": [
+      "sensor"
+    ],
+    "first_seen": "2026-11-29T19:05:09.162376",
+    "last_updated": "2026-11-29T19:05:09.163042",
+    "raw_data": {
+      "source": "rss",
+      "also_found_on": []
+    }
+  },
+  {
+    "id": "3859f76e-bb84-4ebf-a685-75f2ba4e69b0",
+    "source": "afwerx",
+    "source_id": "afwerx_83785",
+    "source_url": "https://afwerx.com/get-funded/",
+    "title": "DAF SBIR SPECIFIC TOPIC 27.BZ \u2013 RELEASE 2",
+    "description": "",
+    "opportunity_type": "SBIR",
+    "status": "Forecasted",
+    "solicitation_number": null,
+    "agency": "Department of Defense",
+    "sub_agency": "U.S. Air Force",
+    "office": "AFWERX",
+    "posted_date": "2026-12-02T00:00:00",
+    "close_date": "2027-01-05T00:00:00",
+    "response_deadline": "2027-01-05T00:00:00",
+    "naics_codes": [],
+    "set_aside": null,
+    "award_floor": null,
+    "award_ceiling": null,
+    "arctic_relevance_score": 0.1,
+    "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
+    "arctic_keywords_found": [],
+    "first_seen": "2026-11-29T19:05:15.077155",
+    "last_updated": "2026-11-29T19:05:15.077157",
+    "raw_data": {
+      "markers": "AF",
+      "scraped_from": "https://afwerx.com/get-funded/"
+    }
+  },
+  {
+    "id": "19382f69-65f7-4ea2-91a3-c5637e01703f",
+    "source": "afwerx",
+    "source_id": "afwerx_69049",
+    "source_url": "https://afwerx.com/get-funded/",
+    "title": "DAF STTR SPECIFIC TOPIC 27.TZ \u2013 RELEASE 2",
+    "description": "",
+    "opportunity_type": "STTR",
+    "status": "Forecasted",
+    "solicitation_number": null,
+    "agency": "Department of Defense",
+    "sub_agency": "U.S. Air Force",
+    "office": "AFWERX",
+    "posted_date": "2026-12-02T00:00:00",
+    "close_date": "2027-01-06T00:00:00",
+    "response_deadline": "2027-01-06T00:00:00",
+    "naics_codes": [],
+    "set_aside": null,
+    "award_floor": null,
+    "award_ceiling": null,
+    "arctic_relevance_score": 0.1,
+    "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
+    "arctic_keywords_found": [],
+    "first_seen": "2026-11-29T19:05:15.077368",
+    "last_updated": "2026-11-29T19:05:15.077369",
+    "raw_data": {
+      "markers": "AF",
+      "scraped_from": "https://afwerx.com/get-funded/"
+    }
+  },
+  {
+    "id": "433eb150-308c-4600-a6fc-d6fc8f5655ad",
+    "source": "spacewerx",
+    "source_id": "spacewerx_33138",
+    "source_url": "https://spacewerx.us/get-funded/",
+    "title": "PY26.2 TACFI NOTICE OF OPPORTUNITY",
+    "description": "",
+    "opportunity_type": "Other",
+    "status": "Open",
+    "solicitation_number": null,
+    "agency": "Department of Defense",
+    "sub_agency": "U.S. Space Force",
+    "office": "SpaceWERX",
+    "posted_date": "2026-06-05T00:00:00",
+    "close_date": null,
+    "response_deadline": null,
+    "naics_codes": [],
+    "set_aside": null,
+    "award_floor": null,
+    "award_ceiling": null,
+    "arctic_relevance_score": 0.1,
+    "arctic_relevance_reasoning": "Defense opportunity - potential arctic application",
+    "arctic_keywords_found": [],
+    "first_seen": "2026-11-29T19:06:07.260142",
+    "last_updated": "2026-11-29T19:06:07.260144",
     "raw_data": {
       "scraped_from": "https://spacewerx.us/get-funded/"
     }
