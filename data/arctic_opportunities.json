@@ -15121,6 +15121,39 @@
     }
   },
   {
+    "id": "3511e8b7-5e9a-4024-99bf-06adebeb0073",
+    "source": "erdcwerx",
+    "source_id": "erdcwerx_8_7903",
+    "source_url": "https://www.erdcwerx.org/cold-regions-research-and-engineering-laboratory-cso/",
+    "title": "Cold Regions Research and Engineering Laboratory CSO",
+    "description": "ERDC invites commercial solutions or potential new capabilities in support of challenges facing Warfighters and the nation in cold and complex regions.",
+    "opportunity_type": "CSO",
+    "status": "Open",
+    "solicitation_number": null,
+    "agency": "U.S. Army Corps of Engineers",
+    "sub_agency": "CRREL (Cold Regions Research and Engineering Laboratory)",
+    "office": "ERDC",
+    "posted_date": null,
+    "close_date": "2026-12-31T00:00:00",
+    "response_deadline": "2026-12-31T00:00:00",
+    "naics_codes": [],
+    "set_aside": null,
+    "award_floor": null,
+    "award_ceiling": null,
+    "arctic_relevance_score": 0.9,
+    "arctic_relevance_reasoning": "High arctic defense relevance: crrel, cold regions research",
+    "arctic_keywords_found": [
+      "crrel",
+      "cold regions research"
+    ],
+    "first_seen": "2026-12-10T01:22:47.434367",
+    "last_updated": "2026-12-10T01:22:47.434370",
+    "raw_data": {
+      "deadline_text": "Open through December 31, 2026ERDC invites commercial solutions or potential new capabilities in support of challenges facing Warfighters and the nation in cold and complex regions.",
+      "scraped_from": "https://www.erdcwerx.org/category/event-tech-challenges/current/"
+    }
+  },
+  {
     "id": "1411282c-37c8-4793-8d4b-ee87b53e8b99",
     "source": "grants_gov",
     "source_id": "348746",
@@ -15146,7 +15179,7 @@
       "joint base elmendorf"
     ],
     "first_seen": "2026-04-20T20:32:52.531513",
-    "last_updated": "2026-12-09T07:16:16.287491",
+    "last_updated": "2026-12-10T01:22:08.078237",
     "raw_data": {
       "id": "348746",
       "number": "W9126G-23-2-SOI-3250",
@@ -15275,7 +15308,7 @@
       "polar navigation"
     ],
     "first_seen": "2026-04-20T20:34:13.078429",
-    "last_updated": "2026-12-09T07:19:05.594133",
+    "last_updated": "2026-12-10T01:24:55.235293",
     "raw_data": {
       "baa_number": "DON26BZ01",
       "topic_number": "NV027",
@@ -15886,7 +15919,7 @@
       "extreme environment"
     ],
     "first_seen": "2026-11-04T18:46:11.211004",
-    "last_updated": "2026-12-09T07:16:58.478226",
+    "last_updated": "2026-12-10T01:22:49.476485",
     "raw_data": {
       "component": "",
       "program": "SBIR",
@@ -15923,7 +15956,7 @@
       "extreme environment"
     ],
     "first_seen": "2026-12-02T17:56:24.617204",
-    "last_updated": "2026-12-09T07:16:57.968630",
+    "last_updated": "2026-12-10T01:22:48.936787",
     "raw_data": {
       "component": "",
       "program": "SBIR",
@@ -15960,7 +15993,7 @@
       "naval"
     ],
     "first_seen": "2026-04-20T20:32:51.751718",
-    "last_updated": "2026-12-09T07:16:16.012098",
+    "last_updated": "2026-12-10T01:22:07.805016",
     "raw_data": {
       "id": "360183",
       "number": "N00178-26-0001",
@@ -16003,7 +16036,7 @@
       "naval"
     ],
     "first_seen": "2026-04-20T20:32:55.164012",
-    "last_updated": "2026-12-09T07:16:18.205303",
+    "last_updated": "2026-12-10T01:22:09.985930",
     "raw_data": {
       "id": "352741",
       "number": "N00173-24-S-BA01",
@@ -16034,7 +16067,7 @@
     "sub_agency": "DOD-ONR",
     "office": null,
     "posted_date": "2024-10-01T00:00:00",
-    "close_date": "2026-12-31T00:00:00",
+    "close_date": "2027-03-31T00:00:00",
     "response_deadline": "2026-09-30T00:00:00",
     "naics_codes": [],
     "set_aside": null,
@@ -16046,7 +16079,7 @@
       "naval"
     ],
     "first_seen": "2026-04-20T20:32:55.553004",
-    "last_updated": "2026-12-09T07:16:18.703441",
+    "last_updated": "2026-12-10T01:22:10.493906",
     "raw_data": {
       "id": "356605",
       "number": "N0001425SB001",
@@ -16132,7 +16165,7 @@
       "naval"
     ],
     "first_seen": "2026-04-20T20:33:02.128478",
-    "last_updated": "2026-12-09T07:16:24.719240",
+    "last_updated": "2026-12-10T01:22:16.499397",
     "raw_data": {
       "id": "361099",
       "number": "N00244-26-S-NPS-F001",
@@ -16283,7 +16316,7 @@
       "sonar"
     ],
     "first_seen": "2026-04-20T20:34:13.077880",
-    "last_updated": "2026-12-09T07:19:05.592913",
+    "last_updated": "2026-12-10T01:24:55.234290",
     "raw_data": {
       "baa_number": "DON26BZ01",
       "topic_number": "NV005",
@@ -16320,7 +16353,7 @@
       "expeditionary"
     ],
     "first_seen": "2026-04-20T20:34:13.078021",
-    "last_updated": "2026-12-09T07:19:05.593084",
+    "last_updated": "2026-12-10T01:24:55.234426",
     "raw_data": {
       "baa_number": "DON26BZ01",
       "topic_number": "NV008",
@@ -16357,7 +16390,7 @@
       "sonar"
     ],
     "first_seen": "2026-04-20T20:34:13.078295",
-    "last_updated": "2026-12-09T07:19:05.593768",
+    "last_updated": "2026-12-10T01:24:55.234985",
     "raw_data": {
       "baa_number": "DON26BZ01",
       "topic_number": "NV020",
@@ -16394,7 +16427,7 @@
       "sonar"
     ],
     "first_seen": "2026-04-20T20:34:13.078392",
-    "last_updated": "2026-12-09T07:19:05.594031",
+    "last_updated": "2026-12-10T01:24:55.235206",
     "raw_data": {
       "baa_number": "DON26BZ01",
       "topic_number": "NV025",
@@ -16431,7 +16464,7 @@
       "naval"
     ],
     "first_seen": "2026-04-20T20:34:13.078553",
-    "last_updated": "2026-12-09T07:19:05.594449",
+    "last_updated": "2026-12-10T01:24:55.235564",
     "raw_data": {
       "baa_number": "DON26BZ01",
       "topic_number": "NV033",
@@ -16579,7 +16612,7 @@
       "resilient"
     ],
     "first_seen": "2026-04-20T20:34:13.078789",
-    "last_updated": "2026-12-09T07:19:05.595049",
+    "last_updated": "2026-12-10T01:24:55.236043",
     "raw_data": {
       "baa_number": "DON26BZ01",
       "topic_number": "NP001",
@@ -22826,7 +22859,7 @@
       "naval"
     ],
     "first_seen": "2026-06-18T14:14:37.180125",
-    "last_updated": "2026-12-09T07:16:21.217283",
+    "last_updated": "2026-12-10T01:22:13.002590",
     "raw_data": {
       "id": "362871",
       "number": "N0001426SF001",
@@ -37576,7 +37609,7 @@
       "naval"
     ],
     "first_seen": "2026-09-22T01:20:33.814773",
-    "last_updated": "2026-12-09T07:16:17.214724",
+    "last_updated": "2026-12-10T01:22:09.011085",
     "raw_data": {
       "id": "363906",
       "number": "N0001426SF002",
@@ -44774,7 +44807,7 @@
       "expeditionary"
     ],
     "first_seen": "2026-11-04T18:46:10.822784",
-    "last_updated": "2026-12-09T07:16:57.968662",
+    "last_updated": "2026-12-10T01:22:48.936822",
     "raw_data": {
       "component": "",
       "program": "SBIR",
@@ -44811,7 +44844,7 @@
       "expeditionary"
     ],
     "first_seen": "2026-11-04T18:46:10.822876",
-    "last_updated": "2026-12-09T07:16:57.968728",
+    "last_updated": "2026-12-10T01:22:48.936890",
     "raw_data": {
       "component": "",
       "program": "SBIR",
@@ -44848,7 +44881,7 @@
       "resilient"
     ],
     "first_seen": "2026-11-04T18:46:10.822904",
-    "last_updated": "2026-12-09T07:16:57.968750",
+    "last_updated": "2026-12-10T01:22:48.936911",
     "raw_data": {
       "component": "",
       "program": "SBIR",
@@ -44885,7 +44918,7 @@
       "expeditionary"
     ],
     "first_seen": "2026-11-04T18:46:10.823182",
-    "last_updated": "2026-12-09T07:16:57.969126",
+    "last_updated": "2026-12-10T01:22:48.937292",
     "raw_data": {
       "component": "",
       "program": "SBIR",
@@ -44922,7 +44955,7 @@
       "submarine"
     ],
     "first_seen": "2026-11-04T18:46:10.823286",
-    "last_updated": "2026-12-09T07:16:57.969200",
+    "last_updated": "2026-12-10T01:22:48.937362",
     "raw_data": {
       "component": "",
       "program": "SBIR",
@@ -44959,7 +44992,7 @@
       "expeditionary"
     ],
     "first_seen": "2026-11-04T18:46:10.823331",
-    "last_updated": "2026-12-09T07:16:57.969250",
+    "last_updated": "2026-12-10T01:22:48.937396",
     "raw_data": {
       "component": "",
       "program": "SBIR",
@@ -44996,7 +45029,7 @@
       "naval"
     ],
     "first_seen": "2026-11-04T18:46:10.823387",
-    "last_updated": "2026-12-09T07:16:57.969291",
+    "last_updated": "2026-12-10T01:22:48.937438",
     "raw_data": {
       "component": "",
       "program": "SBIR",
@@ -45033,7 +45066,7 @@
       "undersea"
     ],
     "first_seen": "2026-11-04T18:46:10.823506",
-    "last_updated": "2026-12-09T07:16:57.969411",
+    "last_updated": "2026-12-10T01:22:48.937586",
     "raw_data": {
       "component": "",
       "program": "STTR",
@@ -45070,7 +45103,7 @@
       "naval"
     ],
     "first_seen": "2026-11-04T18:46:10.823641",
-    "last_updated": "2026-12-09T07:16:57.969559",
+    "last_updated": "2026-12-10T01:22:48.937685",
     "raw_data": {
       "component": "",
       "program": "STTR",
@@ -45107,7 +45140,7 @@
       "resilient"
     ],
     "first_seen": "2026-11-04T18:46:11.210988",
-    "last_updated": "2026-12-09T07:16:58.478215",
+    "last_updated": "2026-12-10T01:22:49.476475",
     "raw_data": {
       "component": "",
       "program": "SBIR",
@@ -48536,7 +48569,7 @@
       "resilient"
     ],
     "first_seen": "2026-12-02T08:36:19.185352",
-    "last_updated": "2026-12-09T07:17:18.907039",
+    "last_updated": "2026-12-10T01:23:08.990649",
     "raw_data": {
       "source": "darpa_opportunities_page",
       "card_lines": [
@@ -48654,7 +48687,7 @@
       "resilient"
     ],
     "first_seen": "2026-12-02T17:56:24.617070",
-    "last_updated": "2026-12-09T07:16:57.968551",
+    "last_updated": "2026-12-10T01:22:48.936681",
     "raw_data": {
       "component": "",
       "program": "SBIR",
@@ -49492,6 +49525,70 @@
     ],
     "first_seen": "2026-12-09T07:16:56.727647",
     "last_updated": "2026-12-09T07:16:56.727649",
+    "raw_data": {
+      "deadline_text": "Continuously OpenERDC engages in research that addresses some of the world\u2019s toughest challenges in Military Engineering and Engineered Resilient Systems. As a result, ERDC is requesting white papers in response to this Broad Other Transaction Authority Announcement.",
+      "scraped_from": "https://www.erdcwerx.org/category/event-tech-challenges/current/"
+    }
+  },
+  {
+    "id": "1a183f64-e507-4ef5-95c1-7f5ad264a536",
+    "source": "erdcwerx",
+    "source_id": "erdcwerx_5_2015",
+    "source_url": "https://www.erdcwerx.org/information-technology-laboratory-cso/",
+    "title": "Information Technology Laboratory CSO",
+    "description": "ERDC invites commercial solutions in support of integrated digital transformation, advanced computing, secure and resilient systems, and data-driven decision-making to address complex defense and civil works challenges.",
+    "opportunity_type": "CSO",
+    "status": "Open",
+    "solicitation_number": null,
+    "agency": "U.S. Army Corps of Engineers",
+    "sub_agency": "ERDC",
+    "office": "ERDC",
+    "posted_date": null,
+    "close_date": "2027-10-30T00:00:00",
+    "response_deadline": "2027-10-30T00:00:00",
+    "naics_codes": [],
+    "set_aside": null,
+    "award_floor": null,
+    "award_ceiling": null,
+    "arctic_relevance_score": 0.35,
+    "arctic_relevance_reasoning": "Defense technology relevant to arctic operations: resilient",
+    "arctic_keywords_found": [
+      "resilient"
+    ],
+    "first_seen": "2026-12-10T01:22:47.393462",
+    "last_updated": "2026-12-10T01:22:47.393464",
+    "raw_data": {
+      "deadline_text": "October 30, 2027ERDC invites commercial solutions in support of integrated digital transformation, advanced computing, secure and resilient systems, and data-driven decision-making to address complex defense and civil works challenges.",
+      "scraped_from": "https://www.erdcwerx.org/category/event-tech-challenges/current/"
+    }
+  },
+  {
+    "id": "2a2bb4f0-64fb-4fa9-8938-49dad253b5dc",
+    "source": "erdcwerx",
+    "source_id": "erdcwerx_6_6741",
+    "source_url": "https://www.erdcwerx.org/broad-other-transaction-authority-announcement/",
+    "title": "Broad Other Transaction Authority Announcement",
+    "description": "ERDC engages in research that addresses some of the world\u2019s toughest challenges in Military Engineering and Engineered Resilient Systems. As a result, ERDC is requesting white papers in response to this Broad Other Transaction Authority Announcement.",
+    "opportunity_type": "OTA",
+    "status": "Open",
+    "solicitation_number": null,
+    "agency": "U.S. Army Corps of Engineers",
+    "sub_agency": "ERDC",
+    "office": "ERDC",
+    "posted_date": null,
+    "close_date": null,
+    "response_deadline": null,
+    "naics_codes": [],
+    "set_aside": null,
+    "award_floor": null,
+    "award_ceiling": null,
+    "arctic_relevance_score": 0.35,
+    "arctic_relevance_reasoning": "Defense technology relevant to arctic operations: resilient",
+    "arctic_keywords_found": [
+      "resilient"
+    ],
+    "first_seen": "2026-12-10T01:22:47.407366",
+    "last_updated": "2026-12-10T01:22:47.407370",
     "raw_data": {
       "deadline_text": "Continuously OpenERDC engages in research that addresses some of the world\u2019s toughest challenges in Military Engineering and Engineered Resilient Systems. As a result, ERDC is requesting white papers in response to this Broad Other Transaction Authority Announcement.",
       "scraped_from": "https://www.erdcwerx.org/category/event-tech-challenges/current/"
