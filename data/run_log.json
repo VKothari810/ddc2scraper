@@ -1,7 +1,7 @@
 {
-  "run_id": "14d11ee0-fcbb-491f-bfd1-97c0ef87da36",
-  "started_at": "2026-12-25T17:32:57.309105",
-  "completed_at": "2026-12-25T17:34:17.017704",
+  "run_id": "153e07fa-17ba-425d-a2b7-5df2771bfaa1",
+  "started_at": "2026-12-26T02:41:22.981512",
+  "completed_at": "2026-12-26T02:42:37.777122",
   "collectors_run": [
     "sam_gov",
     "grants_gov",
@@ -23,94 +23,94 @@
       "count": 0,
       "errors": 0,
       "error_message": "",
-      "duration_seconds": 7.3e-05
+      "duration_seconds": 5.5e-05
     },
     "grants_gov": {
       "status": "success",
       "count": 364,
       "errors": 0,
       "error_message": "",
-      "duration_seconds": 13.744332
+      "duration_seconds": 13.611528
     },
     "sbir_gov": {
       "status": "success",
       "count": 0,
       "errors": 0,
       "error_message": "",
-      "duration_seconds": 21.015007
+      "duration_seconds": 20.094658
     },
     "erdcwerx": {
       "status": "success",
       "count": 10,
       "errors": 0,
       "error_message": "",
-      "duration_seconds": 4.818069
+      "duration_seconds": 4.885684
     },
     "dsip": {
       "status": "success",
       "count": 134,
       "errors": 0,
       "error_message": "",
-      "duration_seconds": 4.111434
+      "duration_seconds": 2.202773
     },
     "diu": {
       "status": "success",
       "count": 3,
       "errors": 0,
       "error_message": "",
-      "duration_seconds": 8.905303
+      "duration_seconds": 8.98555
     },
     "darpa": {
       "status": "success",
       "count": 37,
       "errors": 0,
       "error_message": "",
-      "duration_seconds": 8.947231
+      "duration_seconds": 7.481257
     },
     "afwerx": {
       "status": "success",
       "count": 4,
       "errors": 0,
       "error_message": "",
-      "duration_seconds": 5.443422
+      "duration_seconds": 5.599624
     },
     "navalx": {
       "status": "success",
       "count": 0,
       "errors": 0,
       "error_message": "",
-      "duration_seconds": 1.712933
+      "duration_seconds": 1.507148
     },
     "sofwerx": {
       "status": "success",
       "count": 0,
       "errors": 0,
       "error_message": "",
-      "duration_seconds": 2.331986
+      "duration_seconds": 2.335708
     },
     "navy_sbir": {
       "status": "success",
       "count": 44,
       "errors": 0,
       "error_message": "",
-      "duration_seconds": 0.503084
+      "duration_seconds": 0.439268
     },
     "army_apps_lab": {
       "status": "success",
       "count": 0,
       "errors": 0,
       "error_message": "",
-      "duration_seconds": 2.326873
+      "duration_seconds": 1.758729
     },
     "spacewerx": {
       "status": "success",
       "count": 1,
       "errors": 0,
       "error_message": "",
-      "duration_seconds": 5.206785
+      "duration_seconds": 5.365343
     }
   },
-  "total_opportunities": 11284,
-  "arctic_opportunities": 1610,
+  "total_opportunities": 11302,
+  "arctic_opportunities": 1613,
   "errors": []
 }
